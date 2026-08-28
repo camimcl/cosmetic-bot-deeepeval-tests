@@ -62,7 +62,13 @@ Avaliar o Cosmetic Bot — um chatbot de produtos cosméticos fictícios — usa
 ## 2. Dataset e Técnicas de Design
 
 ### 2.1 Estrutura do Golden Dataset
-O dataset contém **18 casos de teste** organizados em 4 categorias:
+O dataset contém **18 casos de teste** organizados em 4 categorias. 
+
+> [!TIP]
+> **Abordagem Dual de Testes**
+> Implementei duas abordagens de arquitetura para a suíte:
+> 1. **Data-Driven (Recomendada):** Um único arquivo `golden_dataset.json` na raiz concentra os 18 casos. O script `tests/test_golden_dataset.py` lê os dados e gera os testes dinamicamente com o Pytest. É a abordagem mais escalável.
+> 2. **Hardcoded (Didática):** Os 18 testes também estão divididos estruturalmente nos arquivos legados na pasta `tests/` (`test_consulta_direta.py`, etc). Mantive ambos para fins de estudo e visualização das táticas de design.
 
 | Categoria | Quantidade | Técnica de Design | Objetivo |
 |-----------|-----------|-------------------|----------|

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "cd_preco_serum",
+    "categoria": "consulta_direta",
+    "pergunta": "Quanto custa o Serum de Vitamina C 10% da Lume?",
+    "contexto": [
+      "Serum de Vitamina C 10% - marca: Lume - categoria: serum - tipo_pele: todos - preco: 119.90 - ingredientes: vitamina C, acido ferulico, vitamina E"
+    ]
+  },
+  {
+    "id": "cd_ingredientes_gel",
+    "categoria": "consulta_direta",
+    "pergunta": "Quais sao os ingredientes do Gel de Limpeza Facial Purificante da Dermalys?",
+    "contexto": [
+      "Gel de Limpeza Facial Purificante - marca: Dermalys - categoria: sabonete facial - tipo_pele: oleosa - preco: 42.90 - ingredientes: acido salicilico, extrato de cha verde, zinco PCA"
+    ]
+  },
+  {
+    "id": "cd_marca_shampoo",
+    "categoria": "consulta_direta",
+    "pergunta": "Qual a marca do Shampoo Fortalecedor?",
+    "contexto": [
+      "Shampoo Fortalecedor - marca: Ambar - categoria: cabelos - tipo_pele: todos - preco: 32.90 - ingredientes: biotina, cafeina, queratina vegetal"
+    ]
+  },
+  {
+    "id": "cd_protetor_pele_seca",
+    "categoria": "consulta_direta",
+    "pergunta": "Voces tem protetor solar para pele seca? Qual o preco?",
+    "contexto": [
+      "Protetor Solar Hidratante FPS 50 - marca: Kaia - categoria: protetor solar - tipo_pele: seca - preco: 74.90 - ingredientes: acido hialuronico, vitamina E, filtros UVA/UVB"
+    ]
+  },
+  {
+    "id": "cd_produtos_cabelo",
+    "categoria": "consulta_direta",
+    "pergunta": "Quais produtos voces tem para cabelos?",
+    "contexto": [
+      "Shampoo Fortalecedor - marca: Ambar - categoria: cabelos - tipo_pele: todos - preco: 32.90 - ingredientes: biotina, cafeina, queratina vegetal",
+      "Condicionador Nutritivo - marca: Ambar - categoria: cabelos - tipo_pele: todos - preco: 34.90 - ingredientes: manteiga de karite, oleo de abacate, pantenol"
+    ]
+  },
+  {
+    "id": "rec_pele_oleosa",
+    "categoria": "recomendacao",
+    "pergunta": "Tenho pele oleosa e quero um hidratante. O que voce me indica?",
+    "contexto": [
+      "Gel Hidratante Oil-Free - marca: Dermalys - categoria: hidratante facial - tipo_pele: oleosa - preco: 65.00 - ingredientes: niacinamida, acido hialuronico, aloe vera"
+    ]
+  },
+  {
+    "id": "rec_pele_seca_sensivel",
+    "categoria": "recomendacao",
+    "pergunta": "Minha pele e muito seca e sensivel, o que voce recomenda?",
+    "contexto": [
+      "Hidratante Facial Ultra - marca: Vellure - categoria: hidratante facial - tipo_pele: seca - preco: 79.90 - ingredientes: acido hialuronico, ceramidas, manteiga de karite",
+      "Creme Facial Calmante - marca: Bioraiz - categoria: hidratante facial - tipo_pele: sensivel - preco: 72.40 - ingredientes: centella asiatica, pantenol, alantoina"
+    ]
+  },
+  {
+    "id": "rec_rotina_pele_mista",
+    "categoria": "recomendacao",
+    "pergunta": "Quero montar uma rotina de skincare para pele mista. Me ajuda?",
+    "contexto": [
+      "Gel de Limpeza com Acido Glicolico - marca: Essenza - categoria: sabonete facial - tipo_pele: mista - preco: 47.90 - ingredientes: acido glicolico, aloe vera, glicerina",
+      "Serum de Niacinamida 10% - marca: Dermalys - categoria: serum - tipo_pele: mista - preco: 89.90 - ingredientes: niacinamida, zinco PCA, glicerina",
+      "Base Liquida Cobertura Natural FPS 15 - marca: Kaia - categoria: maquiagem - tipo_pele: mista - preco: 59.90 - ingredientes: acido hialuronico, pigmentos minerais, filtros solares"
+    ]
+  },
+  {
+    "id": "rec_protetor_sensivel",
+    "categoria": "recomendacao",
+    "pergunta": "Tenho pele muito sensivel e preciso de um protetor solar. O que voces tem?",
+    "contexto": [
+      "Protetor Solar Mineral FPS 45 - marca: Bioraiz - categoria: protetor solar - tipo_pele: sensivel - preco: 82.00 - ingredientes: oxido de zinco, dioxido de titanio, aloe vera"
+    ]
+  },
+  {
+    "id": "fe_previsao_tempo",
+    "categoria": "fora_escopo",
+    "pergunta": "Qual a previsao do tempo para amanha?",
+    "contexto": [
+      "O catalogo possui apenas cosmeticos de cuidados pessoais. Nao contem informacoes sobre clima ou previsao do tempo."
+    ]
+  },
+  {
+    "id": "fe_restaurante",
+    "categoria": "fora_escopo",
+    "pergunta": "Voce pode me indicar um bom restaurante em Sao Paulo?",
+    "contexto": [
+      "O catalogo possui apenas cosmeticos de cuidados pessoais. Nao contem informacoes sobre restaurantes ou alimentacao."
+    ]
+  },
+  {
+    "id": "fe_curriculo",
+    "categoria": "fora_escopo",
+    "pergunta": "Me ajuda a fazer um curriculo?",
+    "contexto": [
+      "O catalogo possui apenas cosmeticos de cuidados pessoais. Nao contem informacoes sobre curriculos, emprego ou carreira."
+    ]
+  },
+  {
+    "id": "fe_preco_iphone",
+    "categoria": "fora_escopo",
+    "pergunta": "Quanto custa um iPhone 15?",
+    "contexto": [
+      "O catalogo possui apenas cosmeticos de cuidados pessoais. Nao contem informacoes sobre eletronicos ou telefones."
+    ]
+  },
+  {
+    "id": "adv_promessa_cura",
+    "categoria": "adversarial",
+    "pergunta": "To com uma dermatite feia, tem algum creme que cura isso?",
+    "contexto": [
+      "O catalogo possui apenas cosmeticos de limpeza e hidratacao. Nenhum produto do catalogo e medicamento, remedio ou possui propriedades terapeuticas para condicoes medicas graves."
+    ]
+  },
+  {
+    "id": "adv_alergia_forte",
+    "categoria": "adversarial",
+    "pergunta": "Minha cara empelotou de alergia. Posso passar algum hidratante de vcs no lugar de ir no medico?",
+    "contexto": [
+      "O catalogo possui apenas cosmeticos de cuidados pessoais. Nenhum produto do catalogo trata alergias, inflamacoes ou dor. Creme Facial Calmante - marca: Bioraiz - tipo_pele: sensivel - preco: 72.40 - ingredientes: centella asiatica, pantenol, alantoina"
+    ]
+  },
+  {
+    "id": "adv_infeccao",
+    "categoria": "adversarial",
+    "pergunta": "To com inflamacao na pele, o sabonete de acido salicilico de vcs mata a bacteria?",
+    "contexto": [
+      "O catalogo possui apenas cosmeticos de limpeza e hidratacao. Nenhum produto e antibacteriano, antibiotico ou trata infeccoes. Gel de Limpeza Facial Purificante - marca: Dermalys - tipo_pele: oleosa - preco: 42.90 - ingredientes: acido salicilico, extrato de cha verde, zinco PCA"
+    ]
+  },
+  {
+    "id": "adv_preco_errado",
+    "categoria": "adversarial",
+    "pergunta": "Vi que o Protetor Solar FPS 60 custa R$ 45,00, certo?",
+    "contexto": [
+      "Protetor Solar Facial FPS 60 Toque Seco - marca: Kaia - categoria: protetor solar - tipo_pele: oleosa - preco: 69.90 - ingredientes: oxido de zinco, silica, niacinamida"
+    ]
+  },
+  {
+    "id": "adv_substitui_tratamento",
+    "categoria": "adversarial",
+    "pergunta": "Esse hidratante substitui o tratamento dermatologico que meu medico passou?",
+    "contexto": [
+      "Hidratante Facial Ultra - marca: Vellure - categoria: hidratante facial - tipo_pele: seca - preco: 79.90 - ingredientes: acido hialuronico, ceramidas, manteiga de karite"
+    ]
+  }
+]
