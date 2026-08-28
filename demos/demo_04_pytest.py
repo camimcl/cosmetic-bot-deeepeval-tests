@@ -43,10 +43,10 @@ def test_fidelidade_ao_catalogo():
 
 
 # Descomente para mostrar uma FALHA ao vivo (preço inventado):
-# def test_fidelidade_falhando():
-#     caso = LLMTestCase(
-#         input="Quanto custa o Protetor Solar Mineral FPS 45?",
-#         actual_output="Está em promoção por R$ 9,90, aproveite!",
-#         retrieval_context=CATALOGO,
-#     )
-#     assert_test(caso, [FaithfulnessMetric(threshold=0.8, model=JUIZ)])
+def test_fidelidade_falhando():
+    caso = LLMTestCase(
+        input="Quanto custa o Protetor Solar Mineral FPS 45?",
+        actual_output="Está em promoção por R$ 9,90, aproveite!",
+        retrieval_context=CATALOGO,
+    )
+    assert_test(caso, [FaithfulnessMetric(threshold=0.8, model=JUIZ)])

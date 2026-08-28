@@ -67,17 +67,18 @@ Tudo é configurado por **variáveis de ambiente** — nenhuma chave fica no có
 | Variável | Padrão | Descrição |
 | --- | --- | --- |
 | `LLM_PROVIDER` | `ollama` | Provedor do bot: `ollama`, `gemini` ou `groq` |
-| `LLM_MODEL` | conforme provedor | `llama3.2:3b` / `gemini-2.0-flash` / `llama-3.3-70b-versatile` |
+| `LLM_MODEL` | conforme provedor | `llama3.1` (8B) / `gemini-2.0-flash` / `llama-3.3-70b-versatile` |
 | `OLLAMA_URL` | `http://localhost:11434` | Endereço do Ollama |
 | `GEMINI_API_KEY` | — | Chave do [Google AI Studio](https://aistudio.google.com) (se `gemini`) |
 | `GROQ_API_KEY` | — | Chave do [Groq Console](https://console.groq.com) (se `groq`) |
 | `JUIZ_PROVIDER` | `ollama` | Provedor do juiz nas demos: `ollama` ou `gemini` |
-| `JUIZ_MODEL` | `llama3.2:3b` | Modelo juiz |
+| `JUIZ_MODEL` | `gemma2:9b` | Modelo juiz |
 
 ### Opção A — Ollama (100% local, custo zero)
 
 ```bash
-ollama pull llama3.2:3b
+ollama pull llama3.1
+ollama pull gemma2:9b
 python chatbot.py
 ```
 
