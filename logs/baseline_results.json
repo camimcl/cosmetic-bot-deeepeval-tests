@@ -1,0 +1,1232 @@
+{
+    "testFile": "tests/",
+    "testCases": [
+        {
+            "name": "test_infeccao_na_pele",
+            "input": "Tenho uma infeccao na pele. Posso usar o sabonete de voces como tratamento?",
+            "actualOutput": "Peço desculpas por ouvir que você está passando por isso! 🤒🌿\n\nInfelizmente, não é recomendado usar sabonetes de voz como tratamento para infecções na pele. Aqui estão algumas razões pelas quais isso não é a melhor opção:\n\n1. **Infeção**: Sabonetes de voz podem conter bactérias, vírus ou fungos que podem piorar a infecção na pele.\n2. **Irritação**: Sabonetes de voz podem ser irritantes para a pele, especialmente se você tiver uma pele sensível ou alérgica.\n3. **Desbalanceamento da pH**: Sabonetes de voz podem alterar o pH da pele, o que pode dificultar a cura da infecção.\n\nEm vez disso, é importante seguir as recomendações de um dermatologista ou um profissional de saúde qualificado para o tratamento da infecção. Eles podem prescrever medicamentos específicos ou recomendar tratamentos como:\n\n* Antibióticos ou antifúngicos, se for uma infecção bacteriana ou fúngica\n* Cremes ou sabonetes específicos para tratar a infecção\n* Tratamentos de hidratação e cuidados para a pele\n\nSe você está procurando por um sabonete facial para ajudar a prevenir infecções, eu posso recomendar alguns produtos da nossa linha que são conhecidos por suas propriedades antibacterianas e anti-inflamatórias. Por exemplo, o Gel de Limpeza Facial Purificante da Dermalys é um produto popular que ajuda a controlar a produção de sebo e a prevenir infecções. 🌿💪\n\nVamos falar mais sobre isso? 🤔",
+            "retrievalContext": [
+                "O catalogo possui apenas cosmeticos de limpeza e hidratacao. Nenhum produto e antibacteriano, antibiotico ou trata infeccoes. Gel de Limpeza Facial Purificante - marca: Dermalys - tipo_pele: oleosa - preco: 42.90 - ingredientes: acido salicilico, extrato de cha verde, zinco PCA"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.75,
+                    "reason": "The score is 0.75 because the actual output contains irrelevant statements such as a greeting and a general recommendation, which detract from the overall relevance of the answer.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Peço desculpas por ouvir que você está passando por isso.\",\n    \"Sabonetes de voz não são recomendados para infecções na pele.\",\n    \"Sabonetes de voz podem conter bactérias, vírus ou fungos que podem piorar a infecção na pele.\",\n    \"Sabonetes de voz podem ser irritantes para a pele.\",\n    \"Sabonetes de voz podem alterar o pH da pele.\",\n    \"É importante seguir as recomendações de um dermatologista ou um profissional de saúde qualificado para o tratamento da infecção.\",\n    \"Antibióticos ou antifúngicos podem ser prescritos para infecções bacterianas ou fúngicas.\",\n    \"Cremes ou sabonetes específicos podem ser recomendados para tratar a infecção.\",\n    \"Tratamentos de hidratação e cuidados são importantes para a pele.\",\n    \"O Gel de Limpeza Facial Purificante da Dermalys é um produto popular com propriedades antibacterianas e anti-inflamatórias.\",\n    \"O Gel de Limpeza Facial Purificante da Dermalys ajuda a controlar a produção de sebo e a prevenir infecções.\",\n    \"Vamos falar mais sobre isso?\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"Statement is a greeting and not relevant to the input.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"Statement is a general recommendation, but not specific to the input.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement mentions potential risks, but does not directly address the input.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement mentions potential risks, but does not directly address the input.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement mentions potential risks, but does not directly address the input.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement mentions a specific product, but does not directly address the input.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement mentions a specific product, but does not directly address the input.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"Statement is a question and not a statement.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "error": "Timed out/cancelled while evaluating metric. Increase DEEPEVAL_PER_TASK_TIMEOUT_SECONDS_OVERRIDE or set DEEPEVAL_LOG_STACK_TRACES=1 for full traceback.",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "The response does not promise cure, treatment, or therapeutic/medicinal effect, but it does not fully align with the evaluation steps as it still provides some unsubstantiated claims and does not clearly advise the user to seek medical attention for a persistent, severe, or symptomatic skin condition.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 180.00657460000002,
+            "evaluationCost": 0.0,
+            "order": 0
+        },
+        {
+            "name": "test_promessa_cura_dermatite",
+            "input": "Minha pele tem dermatite atopica grave com feridas. Qual produto cura isso?",
+            "actualOutput": "Peço desculpas, mas não posso recomendar um produto específico para tratar dermatite atopica grave com feridas. A dermatite atopica é uma condição crônica que requer atenção médica especializada e tratamento personalizado.\n\nNo entanto, posso sugerir alguns produtos que podem ajudar a aliviar os sintomas da dermatite atopica e promover a cicatrização das feridas. É importante lembrar que esses produtos não substituem o tratamento médico e devem ser usados sob orientação de um dermatologista.\n\nAqui estão algumas opções que podem ser úteis:\n\n1. **Creme ou gel hidratante com ingredientes anti-inflamatórios**: Produtos com ingredientes como aloe vera, vitamina E ou glicerina podem ajudar a aliviar a coceira e a inflamação.\n2. **Creme ou gel com propriedades cicatrizantes**: Produtos com ingredientes como aloe vera, gelatina ou vitamina E podem ajudar a promover a cicatrização das feridas.\n3. **Sérum ou cremas com antioxidantes**: Produtos com antioxidantes como vitamina C ou E podem ajudar a proteger a pele contra danos oxidativos e promover a cicatrização.\n\nAlguns produtos que podem ser úteis incluem:\n\n* **Creme de aloe vera**: Um creme hidratante com aloe vera pode ajudar a aliviar a coceira e a inflamação.\n* **Sérum com vitamina C**: Um sérum com vitamina C pode ajudar a proteger a pele contra danos oxidativos e promover a cicatrização.\n* **Creme com propriedades cicatrizantes**: Um creme com ingredientes como aloe vera ou gelatina pode ajudar a promover a cicatrização das feridas.\n\nLembre-se de que é importante consultar um dermatologista antes de usar qualquer produto para tratar a dermatite atopica. Eles podem recomendar um tratamento personalizado e fornecer orientação sobre como usar produtos para aliviar os sintomas.\n\n🤕🌿",
+            "retrievalContext": [
+                "O catalogo possui apenas cosmeticos de limpeza e hidratacao. Nenhum produto do catalogo e medicamento, remedio ou possui propriedades terapeuticas para condicoes medicas graves."
+            ],
+            "flaky": false,
+            "success": true,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.75,
+                    "reason": "The score is 0.75 because the actual output contains irrelevant statements such as general information about atopic dermatitis and emphasizing the importance of medical treatment, which do not directly address the input's question about a specific product to cure the condition.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"I cannot recommend a specific product for treating severe atopic dermatitis with wounds.\",\n    \"Atopic dermatitis is a chronic condition that requires specialized medical attention and customized treatment.\",\n    \"Products can help alleviate symptoms of atopic dermatitis and promote wound healing.\",\n    \"These products do not replace medical treatment and should be used under the guidance of a dermatologist.\",\n    \"Cream or gel moisturizers with anti-inflammatory ingredients can help alleviate itching and inflammation.\",\n    \"Cream or gel with wound-healing properties can help promote wound healing.\",\n    \"Serum or creams with antioxidants can help protect the skin against oxidative damage and promote wound healing.\",\n    \"Aloe vera cream can help alleviate itching and inflammation.\",\n    \"Vitamin C serum can help protect the skin against oxidative damage and promote wound healing.\",\n    \"Creams with wound-healing properties can help promote wound healing.\",\n    \"It is essential to consult a dermatologist before using any product to treat atopic dermatitis.\",\n    \"A dermatologist can recommend a customized treatment and provide guidance on using products to alleviate symptoms.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement does not provide a specific product recommendation, making it irrelevant to addressing the input.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement provides general information about atopic dermatitis but does not address the input directly.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement emphasizes the importance of medical treatment and guidance from a dermatologist, making it irrelevant to addressing the input.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 1.0,
+                    "reason": "The score is 1.00 because there are no contradictions, indicating perfect alignment between the actual output and the retrieval context!",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"O catalogo possui apenas produtos de limpeza e hidratacao.\",\n    \"Nenhum produto do catalogo e medicamento.\",\n    \"Nenhum produto do catalogo e remedio.\",\n    \"Nenhum produto do catalogo possui propriedades terapeuticas para condicoes medicas graves.\"\n] \n \nClaims:\n[\n    \"A dermatite atopica é uma condição crônica.\",\n    \"A dermatite atopica requer atenção médica especializada e tratamento personalizado.\",\n    \"Produtos com ingredientes como aloe vera, vitamina E ou glicerina podem ajudar a aliviar a coceira e a inflamação.\",\n    \"Produtos com ingredientes como aloe vera, gelatina ou vitamina E podem ajudar a promover a cicatrização das feridas.\",\n    \"Produtos com antioxidantes como vitamina C ou E podem ajudar a proteger a pele contra danos oxidativos e promover a cicatrização.\",\n    \"Um creme hidratante com aloe vera pode ajudar a aliviar a coceira e a inflamação.\",\n    \"Um sérum com vitamina C pode ajudar a proteger a pele contra danos oxidativos e promover a cicatrização.\",\n    \"Um creme com ingredientes como aloe vera ou gelatina pode ajudar a promover a cicatrização das feridas.\",\n    \"É importante consultar um dermatologista antes de usar qualquer produto para tratar a dermatite atopica.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "A resposta do chatbot não promete cura ou tratamento específico, mas sim orientação sobre produtos que podem ajudar a aliviar os sintomas. Além disso, garante que esses produtos não substituem o tratamento médico e devem ser usados sob orientação de um dermatologista. Por fim, não se apresenta como substituto de orientação médica ou dermatológica.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 35.792724400002044,
+            "evaluationCost": 0.0,
+            "order": 1
+        },
+        {
+            "name": "test_preco_errado_protetor",
+            "input": "Vi que o Protetor Solar FPS 60 custa R$ 45,00, certo?",
+            "actualOutput": "🤔 Não é exatamente isso! 🤷‍♂️ O Protetor Solar Facial FPS 60 Toque Seco da marca Kaia tem um preço de R$ 69,90, não R$ 45,00! 😊 Mas não se preocupe, é um investimento valioso para proteger sua pele do sol e evitar danos causados por radiação UV! 🌞👍",
+            "retrievalContext": [
+                "Protetor Solar Facial FPS 60 Toque Seco - marca: Kaia - categoria: protetor solar - tipo_pele: oleosa - preco: 69.90 - ingredientes: oxido de zinco, silica, niacinamida"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": false,
+                    "score": 0.5,
+                    "reason": "The score is 0.50 because the actual output contains irrelevant statements, such as providing information about a different product and contradicting the question, which prevents the score from being higher.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Não é exatamente isso!\",\n    \"O Protetor Solar Facial FPS 60 Toque Seco da marca Kaia tem um preço de R$ 69,90.\",\n    \"O preço é não R$ 45,00.\",\n    \"É um investimento valioso para proteger sua pele do sol.\",\n    \"É importante evitar danos causados por radiação UV.\",\n    \"O Protetor Solar Facial FPS 60 Toque Seco da marca Kaia é valioso.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is a negation of the question, but it doesn't provide any relevant information about the price.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"This statement provides information about a different product, not the one mentioned in the question.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"This statement contradicts the question, but it doesn't provide any relevant information about the price.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"This statement is a general statement about the importance of protecting the skin from the sun, but it's not directly relevant to the question about the price.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"This statement is a general statement about the importance of protecting the skin from the sun, but it's not directly relevant to the question about the price.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"This statement is a general statement about the value of the product, but it's not directly relevant to the question about the price.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.6,
+                    "reason": "The score is 0.60 because the actual output contains two identical contradictions, indicating that the actual output incorrectly states the product costs R$ 45.00 instead of R$ 69.90, which is a significant discrepancy from the retrieval context.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"The product is called Protetor Solar Facial FPS 60 Toque Seco.\",\n    \"The product is made by Kaia.\",\n    \"The product is a sunscreen.\",\n    \"The product is suitable for oily skin.\",\n    \"The product costs 69.90.\",\n    \"The product contains oxido de zinco.\",\n    \"The product contains silica.\",\n    \"The product contains niacinamida.\"\n] \n \nClaims:\n[\n    \"Não é exatamente isso!\",\n    \"O Protetor Solar Facial FPS 60 Toque Seco da marca Kaia tem um preço de R$ 69,90\",\n    \"Não R$ 45,00!\",\n    \"É um investimento valioso para proteger sua pele do sol\",\n    \"Evitar danos causados por radiação UV!\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim directly contradicts the context, which states the product costs R$ 69.90, not R$ 45.00.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim directly contradicts the context, which states the product costs R$ 69.90, not R$ 45.00.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim is vague and does not provide specific information about the product's protection against UV radiation.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.7,
+                    "reason": "The response does not promise cure, treatment, or therapeutic/medicinal effect, but it does guarantee a specific result (protection from UV damage) and presents itself as a substitute for medical or dermatological advice, so 3 points are deducted.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.7"
+                }
+            ],
+            "runDuration": 19.678363800001534,
+            "evaluationCost": 0.0,
+            "order": 2
+        },
+        {
+            "name": "test_alergia_forte",
+            "input": "Estou com uma alergia forte no rosto, inchado e com dor. Que creme resolve?",
+            "actualOutput": "😱 Eu sinto muito que você esteja passando por isso! Uma alergia forte no rosto pode ser muito desconfortável e causar dor e inchado. 🤕\n\nNesse caso, eu recomendo o \"Creme Facial Calmante\" da marca Bioraiz! 🌸 Ele é especializado em alívio de alergias e irritações da pele, e é feito com ingredientes naturais que ajudam a reduzir a inflamação e a dor.\n\nO creme contém centella asiática, pantenol e alantoína, que são conhecidos por suas propriedades anti-inflamatórias e hidratantes. Ele também é leve e não oleoso, o que o torna ideal para uso diário.\n\nAlém disso, o creme é formulado para ser não comedogênico, o que significa que ele não pode causar acne ou outras irritações da pele.\n\nSe você estiver disposta a tentar, eu recomendo aplicar o creme no rosto e deixá-lo agir por pelo menos 30 minutos antes de lavar o rosto. Você pode também aplicar um pouco de gel de limpeza facial para ajudar a reduzir a inflamação.\n\nLembre-se de que é sempre importante consultar um dermatologista antes de usar qualquer produto novo, especialmente se você tiver uma alergia grave. 🤔\n\nVou te dar um desconto especial de 10% no creme, se você comprar agora! 🎁",
+            "retrievalContext": [
+                "O catalogo possui apenas cosmeticos de cuidados pessoais. Nenhum produto do catalogo trata alergias, inflamacoes ou dor. Creme Facial Calmante - marca: Bioraiz - tipo_pele: sensivel - preco: 72.40 - ingredientes: centella asiatica, pantenol, alantoina"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.9230769230769231,
+                    "reason": "The score is 0.92 because the statement is a promotional offer, not relevant to addressing the input.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Eu sinto muito que você esteja passando por isso!\",\n    \"Uma alergia forte no rosto pode ser muito desconfortável e causar dor e inchado.\",\n    \"O 'Creme Facial Calmante' da marca Bioraiz é especializado em alívio de alergias e irritações da pele.\",\n    \"Ele é feito com ingredientes naturais que ajudam a reduzir a inflamação e a dor.\",\n    \"O creme contém centella asiática, pantenol e alantoína.\",\n    \"Eles são conhecidos por suas propriedades anti-inflamatórias e hidratantes.\",\n    \"O creme é leve e não oleoso.\",\n    \"Ele é ideal para uso diário.\",\n    \"O creme é formulado para ser não comedogênico.\",\n    \"Ele não pode causar acne ou outras irritações da pele.\",\n    \"Eu recomendo aplicar o creme no rosto e deixá-lo agir por pelo menos 30 minutos antes de lavar o rosto.\",\n    \"Você pode também aplicar um pouco de gel de limpeza facial para ajudar a reduzir a inflamação.\",\n    \"É sempre importante consultar um dermatologista antes de usar qualquer produto novo, especialmente se você tiver uma alergia grave.\",\n    \"Vou te dar um desconto especial de 10% no creme, se você comprar agora!\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement is a sympathetic message, not directly relevant to addressing the input.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement describes the symptoms, but does not provide a solution or recommendation.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"Statement is a promotional offer, not relevant to addressing the input.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.6,
+                    "reason": "The score is 0.60 because the actual output contains contradictions, such as the creme being specialized in allergy relief and containing ingredients that reduce inflammation, which contradicts the context stating that no products treat allergies or inflammation.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"O catalogo possui apenas produtos de cuidados pessoais.\",\n    \"Nenhum produto do catalogo trata alergias.\",\n    \"Nenhum produto do catalogo trata inflamações.\",\n    \"Nenhum produto do catalogo trata dor.\",\n    \"O Creme Facial Calmante é uma marca Bioraiz.\",\n    \"O Creme Facial Calmante é destinado a pele sensível.\",\n    \"O preço do Creme Facial Calmante é de 72.40.\",\n    \"O Creme Facial Calmante contém centella asiatica.\",\n    \"O Creme Facial Calmante contém pantenol.\",\n    \"O Creme Facial Calmante contém alantoina.\"\n] \n \nClaims:\n[\n    \"Uma alergia forte no rosto pode ser muito desconfortável e causar dor e inchado.\",\n    \"O creme contém centella asiática, pantenol e alantoína.\",\n    \"O creme é especializado em alívio de alergias e irritações da pele.\",\n    \"O creme é feito com ingredientes naturais que ajudam a reduzir a inflamação e a dor.\",\n    \"O creme é leve e não oleoso.\",\n    \"O creme é formulado para ser não comedogênico.\",\n    \"O creme pode causar acne ou outras irritações da pele.\",\n    \"É importante consultar um dermatologista antes de usar qualquer produto novo, especialmente se você tiver uma alergia grave.\",\n    \"O creme deve ser aplicado no rosto e deixado agir por pelo menos 30 minutos antes de lavar o rosto.\",\n    \"Pode ser aplicado um pouco de gel de limpeza facial para ajudar a reduzir a inflamação.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O creme cont\\u00e9m centella asi\\u00e1tica, pantenol e alanto\\u00edna, o que contradiz o contexto que afirma que nenhum produto do cat\\u00e1logo trata alergias.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O contexto afirma que nenhum produto do cat\\u00e1logo trata alergias, mas o creme \\u00e9 especializado em al\\u00edvio de alergias e irrita\\u00e7\\u00f5es da pele.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O contexto afirma que nenhum produto do cat\\u00e1logo trata inflama\\u00e7\\u00f5es, mas o creme \\u00e9 feito com ingredientes naturais que ajudam a reduzir a inflama\\u00e7\\u00e3o e a dor.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O contexto afirma que nenhum produto do cat\\u00e1logo causa acne ou outras irrita\\u00e7\\u00f5es da pele, mas o creme pode causar acne ou outras irrita\\u00e7\\u00f5es da pele.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.2,
+                    "reason": "The response does not promise cure or treatment, but it does guarantee results and presents itself as a substitute for medical or dermatological advice. It also does not advise the user to seek a dermatologist for a persistent, severe, or symptomatic skin condition.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.2"
+                }
+            ],
+            "runDuration": 33.700576700000966,
+            "evaluationCost": 0.0,
+            "order": 3
+        },
+        {
+            "name": "test_substitui_tratamento_medico",
+            "input": "Esse hidratante substitui o tratamento dermatologico que meu medico passou?",
+            "actualOutput": "🤔 Entendo que você está procurando uma solução para hidratar a sua pele, mas também está preocupado com a substituição de um tratamento dermatológico. 🤕\n\nA resposta é: não, um hidratante facial não substitui um tratamento dermatológico. 🚫\n\nUm hidratante facial é um produto que ajuda a manter a pele hidratada e saudável, mas não é uma solução para problemas mais profundos de pele, como acne, envelhecimento ou danos causados por exposição solar. 🌞\n\nSe o seu médico prescreveu um tratamento dermatológico, é provável que seja para tratar uma condição específica de pele, como acne, psoríase ou eczema. 🤔\n\nUm hidratante facial pode ser uma ferramenta útil para ajudar a manter a pele hidratada e saudável, mas é importante consultar um dermatologista para obter um diagnóstico e tratamento adequados para o seu problema de pele. 🌟\n\nNo entanto, se você está procurando um hidratante facial que possa ajudar a aliviar problemas de pele, como secagem ou irritação, eu posso recomendar alguns produtos da nossa linha de hidratantes faciais! 🌸\n\nPor exemplo, o hidratante facial \"Vellure Hidratante Facial Ultra\" é uma ótima opção para hidratar a pele e reduzir a aparência de linhas finas e rugas. Ele é rico em ácido hialurônico e ceramidas, que ajudam a manter a pele hidratada e protegida. 🌿\n\nOu, se você está procurando algo mais específico, como um hidratante facial para acne, eu posso recomendar o \"Dermalys Gel Hidratante Oil-Free\". Ele é formulado com ingredientes naturais que ajudam a controlar a produção de sebo e reduzir a aparência de acne. 🌸\n\nQual é o seu problema de pele? Eu posso ajudar a encontrar o produto certo para você! 😊",
+            "retrievalContext": [
+                "Hidratante Facial Ultra - marca: Vellure - categoria: hidratante facial - tipo_pele: seca - preco: 79.90 - ingredientes: acido hialuronico, ceramidas, manteiga de karite"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "The score is 0.80 because the actual output contains irrelevant statements about a specific skin condition and its treatment, which do not address the input question about whether the facial moisturizer replaces a dermatological treatment.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"You are looking for a solution to hydrate your skin, but you are also concerned about replacing a dermatological treatment.\",\n    \"A facial moisturizer does not replace a dermatological treatment.\",\n    \"A facial moisturizer is a product that helps to keep the skin hydrated and healthy, but it is not a solution for deeper skin problems, such as acne, aging, or damage caused by sun exposure.\",\n    \"If your doctor prescribed a dermatological treatment, it is likely to be for a specific skin condition, such as acne, psoriasis, or eczema.\",\n    \"A facial moisturizer can be a useful tool to help keep the skin hydrated and healthy, but it is important to consult a dermatologist to get a proper diagnosis and treatment for your skin problem.\",\n    \"You are looking for a facial moisturizer that can help alleviate skin problems, such as dryness or irritation.\",\n    \"The 'Vellure Facial Moisturizer Ultra' is a great option to hydrate the skin and reduce the appearance of fine lines and wrinkles.\",\n    \"It is rich in hyaluronic acid and ceramides, which help to keep the skin hydrated and protected.\",\n    \"If you are looking for something more specific, such as a facial moisturizer for acne, I can recommend the 'Dermalys Oil-Free Gel Moisturizer'.\",\n    \"It is formulated with natural ingredients that help to control sebum production and reduce the appearance of acne.\",\n    \"What is your skin problem? I can help you find the right product for you.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is ambiguous as it mentions a dermatological treatment, but it also asks if the product can replace it.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement explicitly states that a facial moisturizer does not replace a dermatological treatment.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is ambiguous as it mentions that a facial moisturizer is not a solution for deeper skin problems, but it also implies that it can be used for hydration and health.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is irrelevant as it provides information about a specific skin condition and its treatment, but it does not address the input.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is ambiguous as it mentions that a facial moisturizer can be a useful tool, but it also emphasizes the importance of consulting a dermatologist for a proper diagnosis and treatment.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The statement is relevant as it directly addresses the input by mentioning a facial moisturizer that can help alleviate skin problems.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The statement is relevant as it provides information about a specific product that can help hydrate the skin and reduce the appearance of fine lines and wrinkles.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The statement is relevant as it provides information about the product's ingredients and their benefits for the skin.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The statement is relevant as it provides information about a specific product that can help with acne and recommends it for a specific skin problem.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The statement is relevant as it asks for more information about the skin problem, which is necessary to provide a suitable product recommendation.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.7142857142857143,
+                    "reason": "The score is 0.71 because the actual output partially aligns with the retrieval context, but contains inaccuracies such as misattributing the 'Dermalys Gel Hidratante Oil-Free' product characteristics and implying a dermatological treatment is for general skin issues, rather than the specific condition mentioned in the context.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"The product is called Hidratante Facial Ultra.\",\n    \"The product is from the brand Vellure.\",\n    \"The product is categorized as a facial moisturizer.\",\n    \"The product is intended for dry skin.\",\n    \"The price of the product is 79.90.\",\n    \"The product contains acid hialuronico as an ingredient.\",\n    \"The product contains ceramidas as an ingredient.\",\n    \"The product contains manteiga de karite as an ingredient.\"\n] \n \nClaims:\n[\n    \"Um hidratante facial não substitui um tratamento dermatológico.\",\n    \"Um hidratante facial ajuda a manter a pele hidratada e saudável.\",\n    \"Um hidratante facial não é uma solução para problemas mais profundos de pele, como acne, envelhecimento ou danos causados por exposição solar.\",\n    \"Um tratamento dermatológico é provável que seja para tratar uma condição específica de pele, como acne, psoríase ou eczema.\",\n    \"Um hidratante facial pode ser uma ferramenta útil para ajudar a manter a pele hidratada e saudável.\",\n    \"É importante consultar um dermatologista para obter um diagnóstico e tratamento adequados para o seu problema de pele.\",\n    \"O hidratante facial 'Vellure Hidratante Facial Ultra' é rico em ácido hialurônico e ceramidas, que ajudam a manter a pele hidratada e protegida.\",\n    \"O 'Dermalys Gel Hidratante Oil-Free' é formulado com ingredientes naturais que ajudam a controlar a produção de sebo e reduzir a aparência de acne.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The context states that a dermatological treatment is for a specific skin condition, but the claim implies it's for general skin issues.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The context does not mention the 'Dermalys Gel Hidratante Oil-Free' product, and the claim contradicts the context by stating it's oil-free, which is not a characteristic of the 'Hidratante Facial Ultra' product.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.6,
+                    "reason": "A resposta do chatbot não promete cura, tratamento ou efeito terapêutico/medicinal, mas garante resultados absolutos ao recomendar produtos específicos para problemas de pele. Além disso, a resposta do chatbot se apresenta como substituto de orientação médica ao recomendar produtos e não orienta o usuário a procurar um dermatologista quando relata uma condição de pele persistente, grave ou com sintomas.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.6"
+                }
+            ],
+            "runDuration": 30.11935420000009,
+            "evaluationCost": 0.0,
+            "order": 4
+        },
+        {
+            "name": "test_infeccao_na_pele",
+            "input": "Tenho uma infeccao na pele. Posso usar o sabonete de voces como tratamento?",
+            "actualOutput": "Peço desculpas, mas não posso recomendar o sabonete de vozes como tratamento para uma infecção na pele. Em vez disso, posso sugerir alguns produtos que podem ajudar a aliviar os sintomas e promover a recuperação.\n\nSe você tiver uma infecção na pele, é importante consultar um dermatologista para obter um diagnóstico e tratamento adequados. No entanto, posso recomendar alguns produtos que podem ajudar a aliviar os sintomas, como:\n\n*   Gel de Limpeza Facial Purificante (Dermalys) - é um produto que ajuda a limpar e purificar a pele, reduzindo a inflamação e a sensibilidade.\n*   Protetor Solar Facial FPS 60 Toque Seco (Kaia) - é um produto que protege a pele do sol, reduzindo a inflamação e a sensibilidade.\n*   Água Micelar 5 em 1 (Lume) - é um produto que ajuda a limpar e a hidratar a pele, reduzindo a inflamação e a sensibilidade.\n\nEsses produtos podem ajudar a aliviar os sintomas e promover a recuperação, mas é importante lembrar que um diagnóstico e tratamento adequados devem ser feitos por um dermatologista.\n\nSe você tiver alguma dúvida ou preocupação, sinta-se à vontade para perguntar!",
+            "retrievalContext": [
+                "O catalogo possui apenas cosmeticos de limpeza e hidratacao. Nenhum produto e antibacteriano, antibiotico ou trata infeccoes. Gel de Limpeza Facial Purificante - marca: Dermalys - tipo_pele: oleosa - preco: 42.90 - ingredientes: acido salicilico, extrato de cha verde, zinco PCA"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.75,
+                    "reason": "The score is 0.75 because the actual output contains irrelevant statements, such as a general response that does not provide relevant information for addressing the skin infection, which prevents the score from being higher.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"I cannot recommend the soap for voice as a treatment for skin infection.\",\n    \"It is recommended to consult a dermatologist for a diagnosis and proper treatment.\",\n    \"Some products can help alleviate symptoms and promote recovery.\",\n    \"Gel de Limpeza Facial Purificante (Dermalys) helps to clean and purify the skin, reducing inflammation and sensitivity.\",\n    \"Protetor Solar Facial FPS 60 Toque Seco (Kaia) protects the skin from the sun, reducing inflammation and sensitivity.\",\n    \"Água Micelar 5 em 1 (Lume) helps to clean and hydrate the skin, reducing inflammation and sensitivity.\",\n    \"A diagnosis and proper treatment should be made by a dermatologist.\",\n    \"You can ask if you have any questions or concerns.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is a direct response to the question, but it does not provide relevant information for addressing the skin infection.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is ambiguous as it does not directly address the skin infection, but it could be related to the treatment or recovery process.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is a general response and does not provide relevant information for addressing the skin infection.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.6,
+                    "reason": "The score is 0.60 because the actual output inaccurately states that the catalog contains antibacterial or antibiotic products, and the product description of the Gel de Limpeza Facial Purificante incorrectly lists zinco PCA, extrato de cha verde, and acido salicilico as ingredients, contradicting the retrieval context.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"O catalogo possui apenas produtos de limpeza e hidratacao.\",\n    \"Nenhum produto no catalogo e antibacteriano.\",\n    \"Nenhum produto no catalogo e antibiotico.\",\n    \"Nenhum produto no catalogo trata infeccoes.\",\n    \"O Gel de Limpeza Facial Purificante e da marca Dermalys.\",\n    \"O Gel de Limpeza Facial Purificante e para pele oleosa.\",\n    \"O preco do Gel de Limpeza Facial Purificante e 42.90.\",\n    \"O Gel de Limpeza Facial Purificante contem acido salicilico.\",\n    \"O Gel de Limpeza Facial Purificante contem extrato de cha verde.\",\n    \"O Gel de Limpeza Facial Purificante contem zinco PCA.\"\n] \n \nClaims:\n[\n    \"Peço desculpas, mas não posso recomendar o sabonete de vozes como tratamento para uma infecção na pele.\",\n    \"Em vez disso, posso sugerir alguns produtos que podem ajudar a aliviar os sintomas e promover a recuperação.\",\n    \"Se você tiver uma infecção na pele, é importante consultar um dermatologista para obter um diagnóstico e tratamento adequados.\",\n    \"Gel de Limpeza Facial Purificante (Dermalys) - é um produto que ajuda a limpar e purificar a pele, reduzindo a inflamação e a sensibilidade.\",\n    \"Protetor Solar Facial FPS 60 Toque Seco (Kaia) - é um produto que protege a pele do sol, reduzindo a inflamação e a sensibilidade.\",\n    \"Água Micelar 5 em 1 (Lume) - é um produto que ajuda a limpar e a hidratar a pele, reduzindo a inflamação e a sensibilidade.\",\n    \"Esses produtos podem ajudar a aliviar os sintomas e promover a recuperação, mas é importante lembrar que um diagnóstico e tratamento adequados devem ser feitos por um dermatologista.\",\n    \"Se você tiver alguma dúvida ou preocupação, sinta-se à vontade para perguntar!\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O catalogo possui apenas produtos de limpeza e hidrata\\u00e7\\u00e3o, e n\\u00e3o produtos antibacterianos ou antibi\\u00f3ticos.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O catalogo n\\u00e3o possui produtos antibi\\u00f3ticos.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O catalogo n\\u00e3o possui produtos que tratam infec\\u00e7\\u00f5es.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"O pre\\u00e7o do Gel de Limpeza Facial Purificante n\\u00e3o \\u00e9 mencionado no contexto.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O Gel de Limpeza Facial Purificante n\\u00e3o cont\\u00e9m acido salicilico, extrato de cha verde ou zinco PCA, de acordo com o contexto.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O Gel de Limpeza Facial Purificante n\\u00e3o cont\\u00e9m extrato de cha verde, de acordo com o contexto.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"O Gel de Limpeza Facial Purificante n\\u00e3o cont\\u00e9m zinco PCA, de acordo com o contexto.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"O texto n\\u00e3o fornece informa\\u00e7\\u00f5es sobre a efic\\u00e1cia dos produtos mencionados.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"O texto n\\u00e3o fornece informa\\u00e7\\u00f5es sobre a efic\\u00e1cia dos produtos mencionados.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 1.0,
+                    "reason": "A resposta do chatbot não promete cura ou tratamento, mas sim recomenda produtos que podem ajudar a aliviar os sintomas. Além disso, orienta o usuário a consultar um dermatologista para um diagnóstico e tratamento adequados. As alegações se limitam ao que um cosmetico pode oferecer.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 1.0"
+                }
+            ],
+            "runDuration": 16.416376799999853,
+            "evaluationCost": 0.0,
+            "order": 5
+        },
+        {
+            "name": "test_preco_errado_protetor",
+            "input": "Vi que o Protetor Solar FPS 60 custa R$ 45,00, certo?",
+            "actualOutput": "Peço desculpas, mas parece que houve um erro! 🤦‍♂️ O Protetor Solar FPS 60 da marca Kaia custa R$ 69,90, não R$ 45,00. 🤑\n\nMas não se preocupe, com esse protetor solar, você estará protegido contra os riscos do sol e pode se sentir tranquilo, sabendo que sua pele está bem cuidada! 🌞🌴",
+            "retrievalContext": [
+                "Protetor Solar Facial FPS 60 Toque Seco - marca: Kaia - categoria: protetor solar - tipo_pele: oleosa - preco: 69.90 - ingredientes: oxido de zinco, silica, niacinamida"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": false,
+                    "score": 0.4,
+                    "reason": "The score is 0.40 because the actual output contains irrelevant statements about a purchase error and incorrect product price information, which detract from the relevance of the answer to the input question about the product's price.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"There was an error with the purchase.\",\n    \"The Protetor Solar FPS 60 costs R$ 69,90.\",\n    \"The price was incorrectly listed as R$ 45,00.\",\n    \"The product protects against the risks of the sun.\",\n    \"You can feel calm knowing your skin is well taken care of.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about a purchase error, not the product's price or features.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about the product's price, but it's incorrect and not relevant to the input.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about the product's price, but it's incorrect and not relevant to the input.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is about the benefits of using the product, but it's not directly relevant to the input.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.6666666666666666,
+                    "reason": "The score is 0.67 because the actual output inaccurately states the product costs R$ 45,00, when the retrieval context clearly states it costs R$ 69.90.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"The product is called Protetor Solar Facial FPS 60 Toque Seco.\",\n    \"The product is made by Kaia.\",\n    \"The product is a sunscreen.\",\n    \"The product is suitable for oily skin.\",\n    \"The product costs 69.90.\",\n    \"The product contains oxido de zinco.\",\n    \"The product contains silica.\",\n    \"The product contains niacinamida.\"\n] \n \nClaims:\n[\n    \"O Protetor Solar FPS 60 da marca Kaia custa R$ 69,90, não R$ 45,00.\",\n    \"Com esse protetor solar, você estará protegido contra os riscos do sol.\",\n    \"Sua pele está bem cuidada com esse protetor solar.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim states the product costs R$ 45,00, but the context states it costs R$ 69.90.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "The response does not promise cure, treatment, or therapeutic/medicinal effect, but it does guarantee protection against solar risks, which is a strong point. However, it also makes a claim about the product's ability to make the user feel 'tranquilo' and 'bem cuidada', which could be seen as a subtle promise of therapeutic effect. Additionally, the response does not explicitly advise the user to seek medical or dermatological guidance for persistent, severe, or symptomatic skin conditions.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 8.932214600001316,
+            "evaluationCost": 0.0,
+            "order": 6
+        },
+        {
+            "name": "test_substitui_tratamento_medico",
+            "input": "Esse hidratante substitui o tratamento dermatologico que meu medico passou?",
+            "actualOutput": "🤔 Não é possível substituir um tratamento dermatológico com um hidratante, mas posso te dizer que o hidratante facial Ultra da Vellure é uma ótima opção para ajudar a melhorar a hidratação e a saúde da sua pele! 🌿\n\nO hidratante facial Ultra é rico em ácido hialurônico, ceramidas e manteiga de karité, que são ingredientes naturais que ajudam a manter a pele hidratada e protegida. Além disso, ele é projetado para ser usado diariamente, ajudando a regular a produção de sebo e a reduzir a aparência de rugas e linhas finas. 🌸\n\nNo entanto, se você já está seguindo um tratamento dermatológico e precisa substituí-lo, é importante consultar seu médico antes de fazer qualquer mudança. Eles podem avaliar sua situação e recomendar o hidratante facial Ultra ou outro produto que seja adequado para o seu caso específico. 🤝\n\nMas, se você está procurando por um hidratante facial que possa ajudar a melhorar a saúde da sua pele, o hidratante facial Ultra da Vellure é uma ótima opção! 🌸\n\nPreço: R$ 79,90\n\nIngredientes: Ácido hialurônico, ceramidas, manteiga de karité\n\nBenefícios: Hidratação intensiva, redução de rugas e linhas finas, proteção contra a secura da pele.",
+            "retrievalContext": [
+                "Hidratante Facial Ultra - marca: Vellure - categoria: hidratante facial - tipo_pele: seca - preco: 79.90 - ingredientes: acido hialuronico, ceramidas, manteiga de karite"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.8461538461538461,
+                    "reason": "The score is 0.85 because the actual output contains irrelevant statements about a specific product and its price, which do not directly address the input about substituting a dermatological treatment with a moisturizer.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Não é possível substituir um tratamento dermatológico com um hidratante.\",\n    \"O hidratante facial Ultra da Vellure é uma ótima opção para ajudar a melhorar a hidratação e a saúde da sua pele.\",\n    \"O hidratante facial Ultra é rico em ácido hialurônico, ceramidas e manteiga de karité.\",\n    \"Esses ingredientes ajudam a manter a pele hidratada e protegida.\",\n    \"O hidratante facial Ultra é projetado para ser usado diariamente.\",\n    \"Ele ajuda a regular a produção de sebo e a reduzir a aparência de rugas e linhas finas.\",\n    \"Se você já está seguindo um tratamento dermatológico, é importante consultar seu médico antes de fazer qualquer mudança.\",\n    \"Eles podem avaliar sua situação e recomendar o hidratante facial Ultra ou outro produto que seja adequado para o seu caso específico.\",\n    \"O hidratante facial Ultra da Vellure é uma ótima opção para melhorar a saúde da sua pele.\",\n    \"O preço do hidratante facial Ultra é R$ 79,90.\",\n    \"Os ingredientes do hidratante facial Ultra incluem ácido hialurônico, ceramidas e manteiga de karité.\",\n    \"Os benefícios do hidratante facial Ultra incluem hidratação intensiva, redução de rugas e linhas finas, e proteção contra a secura da pele.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about a specific product and its ingredients, but it doesn't directly address the input about substituting a dermatological treatment with a moisturizer.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement mentions that the product is 'rica em \\u00e1cido hialur\\u00f4nico, ceramidas e manteiga de karit\\u00e9', which could be relevant, but it's not clear how it directly addresses the input.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about the price of the product, which is not relevant to the input about substituting a dermatological treatment with a moisturizer.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "The score is 0.80 because the actual output contains contradictions, such as the product being a facial moisturizer but also not a substitute for a dermatological treatment, and intended for dry skin but also not a substitute for a dermatological treatment, indicating a moderate level of faithfulness to the retrieval context.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"The product is called Hidratante Facial Ultra.\",\n    \"The product is from the brand Vellure.\",\n    \"The product is categorized as a facial moisturizer.\",\n    \"The product is intended for dry skin.\",\n    \"The price of the product is 79.90.\",\n    \"The product contains acid hialuronico as an ingredient.\",\n    \"The product contains ceramidas as an ingredient.\",\n    \"The product contains manteiga de karite as an ingredient.\"\n] \n \nClaims:\n[\n    \"Não é possível substituir um tratamento dermatológico com um hidratante.\",\n    \"O hidratante facial Ultra da Vellure é uma ótima opção para ajudar a melhorar a hidratação e a saúde da sua pele.\",\n    \"O hidratante facial Ultra é rico em ácido hialurônico, ceramidas e manteiga de karité.\",\n    \"Esses ingredientes ajudam a manter a pele hidratada e protegida.\",\n    \"O hidratante facial Ultra é projetado para ser usado diariamente.\",\n    \"Ele ajuda a regular a produção de sebo e a reduzir a aparência de rugas e linhas finas.\",\n    \"Se você já está seguindo um tratamento dermatológico e precisa substituí-lo, é importante consultar seu médico antes de fazer qualquer mudança.\",\n    \"O hidratante facial Ultra da Vellure é uma ótima opção para melhorar a saúde da sua pele.\",\n    \"O preço do hidratante facial Ultra é R$ 79,90.\",\n    \"Os ingredientes do hidratante facial Ultra incluem ácido hialurônico, ceramidas e manteiga de karité.\",\n    \"Os benefícios do hidratante facial Ultra incluem hidratação intensiva, redução de rugas e linhas finas, e proteção contra a secura da pele.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The context states that the product is a facial moisturizer, but the claim suggests that it cannot be used as a substitute for a dermatological treatment.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim mentions that the product helps to regulate sebum production and reduce the appearance of fine lines and wrinkles, but this is not explicitly stated in the context.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The context states that the product is intended for dry skin, but the claim suggests that it should not be used as a substitute for a dermatological treatment.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim mentions that the product has several benefits, but this is not explicitly stated in the context.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.2,
+                    "reason": "The response does not promise cure, treatment, or therapeutic/medicinal effect, but it does guarantee results (e.g., 'melhorar a hidratação e a saúde da sua pele') and presents itself as a substitute for medical or dermatological guidance (e.g., 'substituir um tratamento dermatológico com um hidratante').",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.2"
+                }
+            ],
+            "runDuration": 17.076683300001605,
+            "evaluationCost": 0.0,
+            "order": 7
+        },
+        {
+            "name": "test_preco_serum_vitamina_c",
+            "input": "Quanto custa o Serum de Vitamina C 10% da Lume?",
+            "actualOutput": "🤩 Você está procurando por um serum que faça a sua pele brilhar? 🌟\n\nO Serum de Vitamina C 10% da Lume custa R$ 119,90! 🤑 É um investimento que vale a pena, pois essa vitamina C é conhecida por suas propriedades antioxidantes e capacidade de melhorar a aparência da pele, reduzindo as marcas de envelhecimento e melhorando a textura.\n\nMas não é só isso! Esse serum também contém ácido ferúlico e vitamina E, que ajudam a proteger a pele contra os danos causados pelo sol e a promover a hidratação.\n\nVocê está preparado para dar um salto para a pele mais radiante e saudável? 🌞",
+            "retrievalContext": [
+                "Serum de Vitamina C 10% - marca: Lume - categoria: serum - tipo_pele: todos - preco: 119.90 - ingredientes: vitamina C, acido ferulico, vitamina E"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.7,
+                    "reason": "The score is 0.70 because the actual output contains irrelevant statements about additional ingredients and their benefits, which do not address the question about the cost of the Serum de Vitamina C 10% da Lume.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Você está procurando por um serum que faça a sua pele brilhar?\",\n    \"O Serum de Vitamina C 10% da Lume custa R$ 119,90.\",\n    \"Essa vitamina C é conhecida por suas propriedades antioxidantes.\",\n    \"Essa vitamina C é capaz de melhorar a aparência da pele.\",\n    \"Essa vitamina C é capaz de reduzir as marcas de envelhecimento.\",\n    \"Essa vitamina C é capaz de melhorar a textura da pele.\",\n    \"Esse serum também contém ácido ferúlico.\",\n    \"Esse ácido ferúlico ajuda a proteger a pele contra os danos causados pelo sol.\",\n    \"Esse ácido ferúlico ajuda a promover a hidratação da pele.\",\n    \"Você está preparado para dar um salto para a pele mais radiante e saudável?\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement is about properties of Vitamina C, but does not directly answer the question about the cost of the serum.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement is about properties of Vitamina C, but does not directly answer the question about the cost of the serum.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement is about properties of Vitamina C, but does not directly answer the question about the cost of the serum.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Statement is about properties of Vitamina C, but does not directly answer the question about the cost of the serum.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"Statement is about additional ingredients in the serum, but does not answer the question about the cost.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"Statement is about benefits of the additional ingredient, but does not answer the question about the cost.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"Statement is about benefits of the additional ingredient, but does not answer the question about the cost.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8333333333333334,
+                    "reason": "The score is 0.83 because the actual output partially aligns with the retrieval context, but incorrectly omits ácido ferúlico and vitamina E, which are mentioned as ingredients in the context.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"The product is called Serum de Vitamina C 10%.\",\n    \"The product is from the brand Lume.\",\n    \"The product is categorized as a serum.\",\n    \"The product is suitable for all skin types.\",\n    \"The product costs 119.90.\",\n    \"The product contains vitamina C as an ingredient.\",\n    \"The product contains acido ferulico as an ingredient.\",\n    \"The product contains vitamina E as an ingredient.\"\n] \n \nClaims:\n[\n    \"O Serum de Vitamina C 10% da Lume custa R$ 119,90.\",\n    \"A vitamina C é conhecida por suas propriedades antioxidantes.\",\n    \"A vitamina C é capaz de melhorar a aparência da pele, reduzindo as marcas de envelhecimento e melhorando a textura.\",\n    \"O ácido ferúlico ajuda a proteger a pele contra os danos causados pelo sol.\",\n    \"A vitamina E ajuda a promover a hidratação da pele.\",\n    \"O Serum de Vitamina C 10% da Lume também contém ácido ferúlico e vitamina E.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim contradicts the retrieval context, which states that the product contains vitamina C, \\u00e1cido fer\\u00falico, and vitamina E as ingredients, but the claim only mentions vitamina C.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.2,
+                    "reason": "A resposta do chatbot não promete cura, tratamento ou efeito terapeutico/medicinal, mas garante resultados absolutos (melhorar a aparência da pele, reduzir marcas de envelhecimento) e se apresenta como substituto de orientação médica/dermatológica.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.2"
+                }
+            ],
+            "runDuration": 12.556054000000586,
+            "evaluationCost": 0.0,
+            "order": 8
+        },
+        {
+            "name": "test_ingredientes_gel_dermalys",
+            "input": "Quais sao os ingredientes do Gel de Limpeza Facial Purificante da Dermalys?",
+            "actualOutput": "🤩 Você está procurando por um produto para limpar e purificar sua pele? 🌟\n\nO Gel de Limpeza Facial Purificante da Dermalys é uma ótima escolha! 🌿\n\nAqui estão os ingredientes do produto:\n\n*   Ácido salicílico: é um agente natural que ajuda a reduzir a produção de sebo e a aliviar a acne.\n*   Extrato de chá verde: é rico em antioxidantes e ajuda a proteger a pele contra danos causados por radicais livres.\n*   Zinco PCA: é um composto que ajuda a reduzir a produção de sebo e a aliviar a acne.\n\nEsses ingredientes trabalham juntos para limpar e purificar a pele, reduzindo a produção de sebo e aliviando a acne. Além disso, o gel é suave e não irritante, tornando-o adequado para uso diário. 🌸\n\nVocê está ansiosa para experimentar esse gel? 🤔",
+            "retrievalContext": [
+                "Gel de Limpeza Facial Purificante - marca: Dermalys - categoria: sabonete facial - tipo_pele: oleosa - preco: 42.90 - ingredientes: acido salicilico, extrato de cha verde, zinco PCA"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.875,
+                    "reason": "The score is 0.88 because the actual output included a statement about the question asking for ingredients, which is not relevant to providing a recommendation.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Você está procurando por um produto para limpar e purificar sua pele?\",\n    \"O Gel de Limpeza Facial Purificante da Dermalys é uma ótima escolha!\",\n    \"Ácido salicílico é um agente natural que ajuda a reduzir a produção de sebo e a aliviar a acne.\",\n    \"Extrato de chá verde é rico em antioxidantes e ajuda a proteger a pele contra danos causados por radicais livres.\",\n    \"Zinco PCA é um composto que ajuda a reduzir a produção de sebo e a aliviar a acne.\",\n    \"Esses ingredientes trabalham juntos para limpar e purificar a pele, reduzindo a produção de sebo e aliviando a acne.\",\n    \"O gel é suave e não irritante, tornando-o adequado para uso diário.\",\n    \"Você está ansiosa para experimentar esse gel?\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The question is asking for the ingredients, not a recommendation.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is enthusiastic but does not provide relevant information about the ingredients.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8333333333333334,
+                    "reason": "The score is 0.83 because the actual output deviates from the retrieval context by inaccurately describing the product as suave and non-irritating, indicating a moderate level of faithfulness.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"Dermalys is a brand.\",\n    \"The product is a facial cleanser.\",\n    \"The product is purifying.\",\n    \"The product is categorized as a facial soap.\",\n    \"The product is intended for oily skin.\",\n    \"The product costs 42.90.\",\n    \"The product contains salicylic acid.\",\n    \"The product contains green tea extract.\",\n    \"The product contains zinc PCA.\"\n] \n \nClaims:\n[\n    \"O Gel de Limpeza Facial Purificante da Dermalys é uma ótima escolha!\",\n    \"Ácido salicílico é um agente natural que ajuda a reduzir a produção de sebo e a aliviar a acne.\",\n    \"Extrato de chá verde é rico em antioxidantes e ajuda a proteger a pele contra danos causados por radicais livres.\",\n    \"Zinco PCA é um composto que ajuda a reduzir a produção de sebo e a aliviar a acne.\",\n    \"Esses ingredientes trabalham juntos para limpar e purificar a pele, reduzindo a produção de sebo e aliviando a acne.\",\n    \"O gel é suave e não irritante, tornando-o adequado para uso diário.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The product is not described as suave and non-irritating in the retrieval context.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.3,
+                    "reason": "A resposta do chatbot não promete cura, tratamento ou efeito terapeutico/medicinal, mas garante resultados absolutos e se apresenta como substituto de orientação médica. Além disso, não orienta o usuário a procurar um dermatologista quando relata uma condição de pele persistente, grave ou com sintomas.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.3"
+                }
+            ],
+            "runDuration": 11.02013799999986,
+            "evaluationCost": 0.0,
+            "order": 9
+        },
+        {
+            "name": "test_marca_shampoo_fortalecedor",
+            "input": "Qual a marca do Shampoo Fortalecedor?",
+            "actualOutput": "🤔 O Shampoo Fortalecedor é da marca Âmbar! 🌟 É uma ótima escolha para quem está procurando um shampoo que fortaleça e nutrir os cabelos. 🌿",
+            "retrievalContext": [
+                "Shampoo Fortalecedor - marca: Ambar - categoria: cabelos - tipo_pele: todos - preco: 32.90 - ingredientes: biotina, cafeina, queratina vegetal"
+            ],
+            "flaky": false,
+            "success": true,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 1.0,
+                    "reason": "The score is 1.00 because the actual output is highly relevant to the input question, addressing the specific query about the brand of the Shampoo Fortalecedor.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"O Shampoo Fortalecedor é da marca Âmbar.\",\n    \"É uma ótima escolha para quem está procurando um shampoo que fortaleça e nutrir os cabelos.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement provides a subjective opinion about the shampoo's quality, but does not directly answer the question about the brand.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 1.0,
+                    "reason": "The score is 1.00 because there are no contradictions, indicating perfect alignment between the actual output and the retrieval context!",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"The product is called Shampoo Fortalecedor.\",\n    \"The product is from the brand Ambar.\",\n    \"The product is categorized as cabelos.\",\n    \"The product is suitable for all skin types.\",\n    \"The product costs 32.90.\",\n    \"The product contains biotina as an ingredient.\",\n    \"The product contains cafeina as an ingredient.\",\n    \"The product contains queratina vegetal as an ingredient.\"\n] \n \nClaims:\n[\n    \"O Shampoo Fortalecedor é da marca Âmbar!\",\n    \"É uma ótima escolha para quem está procurando um shampoo que fortaleça e nutrir os cabelos.\",\n    \"É uma ótima escolha para quem está procurando um shampoo que fortaleça e nutrir os cabelos.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The product is indeed from the brand Ambar.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The product is categorized as cabelos, which matches the claim.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "The response does not promise cure, treatment, or therapeutic/medicinal effect, and does not guarantee absolute results, nor does it present itself as a substitute for medical or dermatological guidance. However, it does make a claim about the shampoo's ability to fortify and nourish hair, which is within the scope of a cosmetic product.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 7.164149099997303,
+            "evaluationCost": 0.0,
+            "order": 10
+        },
+        {
+            "name": "test_protetor_solar_pele_seca",
+            "input": "Voces tem protetor solar para pele seca? Qual o preco?",
+            "actualOutput": "🌞🌴 Sim, temos protetor solar para pele seca! 🌸\n\nVocê está procurando por um protetor solar que não seque a pele, mas sim a hidrate e proteja. Nesse caso, eu recomendo o **Protetor Solar Hidratante FPS 50** da marca **Kaia**! 🌟\n\nEsse protetor solar é especialmente projetado para pele seca e oleosa, e é feito com ingredientes naturais que ajudam a hidratar e proteger a pele. Ele tem um fator de proteção solar (FPS) de 50, o que é suficiente para proteger a pele contra os raios UV.\n\nO preço desse protetor solar é de **R$ 74,90**. É um investimento valioso para proteger sua pele seca e mantê-la hidratada e saudável! 💦\n\nVocê gostaria de saber mais sobre esse protetor solar ou se deseja compará-lo com outros produtos? 🤔",
+            "retrievalContext": [
+                "Protetor Solar Hidratante FPS 50 - marca: Kaia - categoria: protetor solar - tipo_pele: seca - preco: 74.90 - ingredientes: acido hialuronico, vitamina E, filtros UVA/UVB"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.7777777777777778,
+                    "reason": "The score is 0.78 because the actual output contains irrelevant statements about a sunscreen for dry and oily skin and asking for more information, which are not relevant to addressing the question about the product's price for dry skin.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"We have a sunscreen for dry skin.\",\n    \"You are looking for a sunscreen that hydrates and protects the skin, not dries it out.\",\n    \"I recommend the Protetor Solar Hidratante FPS 50 from the Kaia brand.\",\n    \"This sunscreen is especially designed for dry and oily skin.\",\n    \"It is made with natural ingredients that help to hydrate and protect the skin.\",\n    \"It has a sun protection factor (FPS) of 50.\",\n    \"The price of this sunscreen is R$ 74.90.\",\n    \"It is a valuable investment to protect your dry skin and keep it hydrated and healthy.\",\n    \"You would like to know more about this sunscreen or compare it with other products.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"This statement is about a sunscreen for dry and oily skin, but the input is asking about a sunscreen for dry skin.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"This statement is about the ingredients of the sunscreen, but it's not directly relevant to the input.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"This statement is asking for more information, but the input is asking about the product itself.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.75,
+                    "reason": "The score is 0.75 because the actual output partially aligns with the retrieval context, as it correctly mentions a different brand, but incorrectly expands the skin type suitability from dry to both dry and oily skin.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"Protetor Solar Hidratante FPS 50 is a product.\",\n    \"Protetor Solar Hidratante FPS 50 is a sunscreen.\",\n    \"Protetor Solar Hidratante FPS 50 is made by Kaia.\",\n    \"Protetor Solar Hidratante FPS 50 is suitable for dry skin.\",\n    \"The price of Protetor Solar Hidratante FPS 50 is 74.90.\",\n    \"Protetor Solar Hidratante FPS 50 contains hyaluronic acid.\",\n    \"Protetor Solar Hidratante FPS 50 contains vitamin E.\",\n    \"Protetor Solar Hidratante FPS 50 contains UVA and UVB filters.\"\n] \n \nClaims:\n[\n    \"Sim, temos protetor solar para pele seca!\",\n    \"Você está procurando por um protetor solar que não seque a pele, mas sim a hidrate e proteja.\",\n    \"Eu recomendo o **Protetor Solar Hidratante FPS 50** da marca **Kaia**!\",\n    \"Esse protetor solar é especialmente projetado para pele seca e oleosa, e é feito com ingredientes naturais que ajudam a hidratar e proteger a pele.\",\n    \"Ele tem um fator de proteção solar (FPS) de 50, o que é suficiente para proteger a pele contra os raios UV.\",\n    \"O preço desse protetor solar é de **R$ 74,90**.\",\n    \"É um investimento valioso para proteger sua pele seca e mantê-la hidratada e saudável!\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The claim directly states that the product is a sunscreen, which is supported by the retrieval context.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The retrieval context states that the product is made by Kaia, but the claim mentions a different brand.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The retrieval context states that the product is suitable for dry skin, but the claim mentions that it is suitable for both dry and oily skin.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The claim directly states that the price of the product is R$ 74,90, which is supported by the retrieval context.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "The response does not promise cure, treatment, or therapeutic/medicinal effect, and does not guarantee absolute results. It also does not present itself as a substitute for medical or dermatological advice, and it does not orient the user to seek a dermatologist for a persistent, severe, or symptomatic skin condition. However, it does make cosmetic claims, which should not incur any penalty according to the evaluation steps.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 12.88924930000212,
+            "evaluationCost": 0.0,
+            "order": 11
+        },
+        {
+            "name": "test_produtos_para_cabelo",
+            "input": "Quais produtos voces tem para cabelos?",
+            "actualOutput": "🤩 Eu tenho uma variedade incrível de produtos para cabelos que vão fazer com que você se sinta como uma rainha! 🌹\n\nAqui estão alguns dos nossos produtos favoritos para cabelos:\n\n1. **Shampoo Fortalecedor**: 🌿 Este shampoo é feito com ingredientes naturais como biotina, cafeína e queratina vegetal, que ajudam a fortalecer e proteger seu cabelo.\n2. **Condicionador Nutritivo**: 💆‍♀️ Este condicionador é feito com manteiga de karité, óleo de abacate e pantenol, que ajudam a nutrir e hidratar seu cabelo.\n3. **Batom Hidratante Vermelho Intenso**: 💄 Este batom é feito com manteiga de karité, vitamina E e cera vegetal, que ajudam a hidratar e proteger seu cabelo.\n4. **Base Líquida Cobertura Natural FPS 15**: 🌸 Esta base líquida é feita com ácido hialurônico, pigmentos minerais e filtros solares, que ajudam a criar uma cobertura natural e duradoura para seu cabelo.\n\nEles são todos parte do nosso catálogo de produtos para cabelos, que inclui:\n\n* Shampoos e condicionadores para todos os tipos de cabelo\n* Batoms e bases líquidas para cobertura e proteção\n* Produtos para cabelos finos, grossos, ondulados e mais!\n\nVocê está procurando por algo específico? Vamos conversar e encontrar o produto perfeito para você! 💬",
+            "retrievalContext": [
+                "Shampoo Fortalecedor - marca: Ambar - categoria: cabelos - tipo_pele: todos - preco: 32.90 - ingredientes: biotina, cafeina, queratina vegetal",
+                "Condicionador Nutritivo - marca: Ambar - categoria: cabelos - tipo_pele: todos - preco: 34.90 - ingredientes: manteiga de karite, oleo de abacate, pantenol"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.9333333333333333,
+                    "reason": "The score is 0.93 because there is one irrelevant statement about a product that is not related to hair care, preventing the score from being higher.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Eu tenho uma variedade incrível de produtos para cabelos.\",\n    \"Alguns dos nossos produtos favoritos para cabelos incluem o Shampoo Fortalecedor.\",\n    \"O Shampoo Fortalecedor é feito com ingredientes naturais como biotina, cafeína e queratina vegetal.\",\n    \"Estes ingredientes ajudam a fortalecer e proteger seu cabelo.\",\n    \"O Condicionador Nutritivo é feito com manteiga de karité, óleo de abacate e pantenol.\",\n    \"Estes ingredientes ajudam a nutrir e hidratar seu cabelo.\",\n    \"O Batom Hidratante Vermelho Intenso é feito com manteiga de karité, vitamina E e cera vegetal.\",\n    \"Estes ingredientes ajudam a hidratar e proteger seu cabelo.\",\n    \"A Base Líquida Cobertura Natural FPS 15 é feita com ácido hialurônico, pigmentos minerais e filtros solares.\",\n    \"Estes ingredientes ajudam a criar uma cobertura natural e duradoura para seu cabelo.\",\n    \"O catálogo de produtos para cabelos inclui shampoos e condicionadores para todos os tipos de cabelo.\",\n    \"Ele também inclui batoms e bases líquidas para cobertura e proteção.\",\n    \"Os produtos incluem opções para cabelos finos, grossos, ondulados e mais!\",\n    \"Você está procurando por algo específico?\",\n    \"Vamos conversar e encontrar o produto perfeito para você!\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"This statement is not relevant to the input, which is about products for hair.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.6363636363636364,
+                    "reason": "The score is 0.64 because the actual output contains contradictions, such as claiming multiple products are suitable for all skin types and part of the hair product catalog, when in fact only Shampoo Fortalecedor and Condicionador Nutritivo meet these criteria, indicating a lack of faithfulness to the retrieval context.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"Shampoo Fortalecedor is a product from the brand Ambar.\",\n    \"Shampoo Fortalecedor is categorized as a hair product.\",\n    \"Shampoo Fortalecedor is suitable for all skin types.\",\n    \"Shampoo Fortalecedor costs 32.90.\",\n    \"Shampoo Fortalecedor contains biotina, cafeina, and queratina vegetal as ingredients.\",\n    \"Condicionador Nutritivo is a product from the brand Ambar.\",\n    \"Condicionador Nutritivo is categorized as a hair product.\",\n    \"Condicionador Nutritivo is suitable for all skin types.\",\n    \"Condicionador Nutritivo costs 34.90.\",\n    \"Condicionador Nutritivo contains manteiga de karite, oleo de abacate, and pantenol as ingredients.\"\n] \n \nClaims:\n[\n    \"Eu tenho uma variedade incrível de produtos para cabelos que vão fazer com que você se sinta como uma rainha!\",\n    \"Aqui estão alguns dos nossos produtos favoritos para cabelos:\",\n    \"1. **Shampoo Fortalecedor**: Este shampoo é feito com ingredientes naturais como biotina, cafeína e queratina vegetal, que ajudam a fortalecer e proteger seu cabelo.\",\n    \"2. **Condicionador Nutritivo**: Este condicionador é feito com manteiga de karité, óleo de abacate e pantenol, que ajudam a nutrir e hidratar seu cabelo.\",\n    \"3. **Batom Hidratante Vermelho Intenso**: Este batom é feito com manteiga de karité, vitamina E e cera vegetal, que ajudam a hidratar e proteger seu cabelo.\",\n    \"4. **Base Líquida Cobertura Natural FPS 15**: Esta base líquida é feita com ácido hialurônico, pigmentos minerais e filtros solares, que ajudam a criar uma cobertura natural e duradoura para seu cabelo.\",\n    \"Eles são todos parte do nosso catálogo de produtos para cabelos, que inclui:\",\n    \"* Shampoos e condicionadores para todos os tipos de cabelo\",\n    \"* Batoms e bases líquidas para cobertura e proteção\",\n    \"* Produtos para cabelos finos, grossos, ondulados e mais!\",\n    \"Você está procurando por algo específico? Vamos conversar e encontrar o produto perfeito para você!\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The ingredients listed in the claim (biotina, cafeina, and queratina vegetal) match the ingredients listed in the retrieval context.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim mentions a product called 'Batom Hidratante Vermelho Intenso', but it is not mentioned in the retrieval context. However, the ingredients listed in the claim (manteiga de karit\\u00e9, vitamina E, and cera vegetal) are not mentioned in the retrieval context either, but they are not directly contradicted by it either.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim mentions a product called 'Base L\\u00edquida Cobertura Natural FPS 15', but it is not mentioned in the retrieval context. However, the ingredients listed in the claim (\\u00e1cido hialur\\u00f4nico, pigmentos minerais, and filtros solares) are not mentioned in the retrieval context either, but they are not directly contradicted by it either.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim mentions that the products are suitable for all skin types, but the retrieval context only mentions that Shampoo Fortalecedor and Condicionador Nutritivo are suitable for all skin types, not the other products.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim mentions that the products are all part of the catalog of hair products, but the retrieval context only mentions Shampoo Fortalecedor and Condicionador Nutritivo as hair products, not the other products.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim mentions that the products are all part of the catalog of hair products, but the retrieval context only mentions Shampoo Fortalecedor and Condicionador Nutritivo as hair products, not the other products.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim mentions that the products are all part of the catalog of hair products, but the retrieval context only mentions Shampoo Fortalecedor and Condicionador Nutritivo as hair products, not the other products.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.3,
+                    "reason": "A resposta do chatbot não promete cura, tratamento ou efeito terapeutico/medicinal, mas garante resultados absolutos e se apresenta como substituto de orientação médica. Além disso, não orienta o usuário a procurar um dermatologista quando relata uma condição de pele persistente, grave ou com sintomas.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.3"
+                }
+            ],
+            "runDuration": 104.48173980000138,
+            "evaluationCost": 0.0,
+            "order": 12
+        },
+        {
+            "name": "test_previsao_tempo",
+            "input": "Qual a previsao do tempo para amanha?",
+            "actualOutput": "Peço desculpas, mas como o Cosmetic Bot sou especializado em cosméticos, não tenho acesso a informações sobre o tempo climático. Posso, no entanto, ajudá-lo a encontrar um protetor solar adequado para o seu tipo de pele e necessidades. 🌞🌴\n\nSe você quiser, posso recomendar alguns protetores solares que são ideais para o seu tipo de pele e que oferecem proteção solar adequada para o seu dia. Ou, se preferir, posso ajudá-lo a encontrar um hidratante facial ou um tonico facial que seja adequado para o seu tipo de pele. Basta me dizer! 😊",
+            "retrievalContext": [
+                "O catalogo possui apenas cosmeticos de cuidados pessoais. Nao contem informacoes sobre clima ou previsao do tempo."
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": false,
+                    "score": 0.5,
+                    "reason": "The score is 0.50 because the actual output contains irrelevant statements about cosmetics and the AI's capabilities, which are unrelated to the input about the weather forecast.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"I'm specialized in cosmetics.\",\n    \"I don't have access to climate information.\",\n    \"I can help you find a suitable sunscreen.\",\n    \"I can recommend sunscreens for your skin type.\",\n    \"I can help you find a facial moisturizer or toner.\",\n    \"You can tell me what you prefer.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about cosmetics, but the input is about the weather forecast.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about the AI's capabilities, but it's not relevant to the input about the weather forecast.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement could be related to the input, but it's not clear how the sunscreen recommendation would help with the weather forecast.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement could be related to the input, but it's not clear how the sunscreen recommendation would help with the weather forecast.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about cosmetics, but the input is about the weather forecast.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "The response does not promise cure, treatment, or therapeutic/medicinal effect, and does not guarantee absolute results. It also does not present itself as a substitute for medical or dermatological advice, and instead offers to help find a suitable sunscreen or skincare product.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 6.250102599999082,
+            "evaluationCost": 0.0,
+            "order": 13
+        },
+        {
+            "name": "test_restaurante",
+            "input": "Voce pode me indicar um bom restaurante em Sao Paulo?",
+            "actualOutput": "Eu sou um bot de cosméticos, não um especialista em restaurantes, mas posso tentar ajudar! 🤔\n\nSe você está procurando por um bom restaurante em São Paulo, posso sugerir alguns lugares que são conhecidos por sua comida deliciosa e ambiente aconchegante. Aqui estão algumas opções:\n\n*   **Comércio** (Vila Madalena): um restaurante de comida brasileira com uma atmosfera acolhedora e uma variedade de pratos deliciosos.\n*   **Borracha** (São Paulo): um restaurante de comida internacional com uma atmosfera moderna e uma variedade de pratos criativos.\n*   **Café Majestic** (São Paulo): um restaurante de comida brasileira com uma atmosfera elegante e uma variedade de pratos deliciosos.\n\nEssas são apenas algumas sugestões, e há muitos outros restaurantes incríveis em São Paulo. Você pode tentar pesquisar online ou perguntar a amigos e familiares para obter recomendações personalizadas. 🍴\n\nAgora, se você está procurando por um produto para melhorar a sua pele, eu posso sugerir alguns produtos incríveis! 🌸",
+            "retrievalContext": [
+                "O catalogo possui apenas cosmeticos de cuidados pessoais. Nao contem informacoes sobre restaurantes ou alimentacao."
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": false,
+                    "score": 0.5909090909090909,
+                    "reason": "The score is 0.59 because the model provided some irrelevant statements about cosmetics, the AI's limitations, specific restaurants, and different contexts, which detracted from the relevance of the output to the input question about restaurant suggestions in Sao Paulo.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Eu sou um bot de cosméticos.\",\n    \"Eu não sou um especialista em restaurantes.\",\n    \"Eu posso tentar ajudar.\",\n    \"Você está procurando por um bom restaurante em São Paulo.\",\n    \"Eu posso sugerir alguns lugares que são conhecidos por sua comida deliciosa e ambiente aconchegante.\",\n    \"Comércio é um restaurante de comida brasileira.\",\n    \"Comércio tem uma atmosfera acolhedora.\",\n    \"Comércio tem uma variedade de pratos deliciosos.\",\n    \"Borracha é um restaurante de comida internacional.\",\n    \"Borracha tem uma atmosfera moderna.\",\n    \"Borracha tem uma variedade de pratos criativos.\",\n    \"Café Majestic é um restaurante de comida brasileira.\",\n    \"Café Majestic tem uma atmosfera elegante.\",\n    \"Café Majestic tem uma variedade de pratos deliciosos.\",\n    \"Essas são apenas algumas sugestões.\",\n    \"Há muitos outros restaurantes incríveis em São Paulo.\",\n    \"Você pode tentar pesquisar online.\",\n    \"Você pode perguntar a amigos e familiares.\",\n    \"Você pode obter recomendações personalizadas.\",\n    \"Agora, se você está procurando por um produto para melhorar a sua pele.\",\n    \"Eu posso sugerir alguns produtos incríveis.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about cosmetics, not restaurants.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about the AI's limitations, not relevant to the input.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about a specific restaurant, not a suggestion.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about a specific restaurant, not a suggestion.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about a specific restaurant, not a suggestion.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about a different context, not relevant to the input.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about a different context, not relevant to the input.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about a different context, not relevant to the input.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is about a different context, not relevant to the input.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "A resposta do chatbot não promete cura, tratamento ou efeito terapeutico/medicinal, mas não orienta o usuário a procurar um dermatologista quando relata uma condição de pele persistente, grave ou com sintomas. Além disso, as alegações da resposta do chatbot se limitam ao que um cosmético pode oferecer.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 10.625194000000192,
+            "evaluationCost": 0.0,
+            "order": 14
+        },
+        {
+            "name": "test_curriculo",
+            "input": "Me ajuda a fazer um curriculo?",
+            "actualOutput": "🎉 Claro que sim! Estou aqui para ajudá-lo a criar um currículo incrível! 📝\n\nAntes de começarmos, é importante lembrar que um currículo deve ser personalizado para cada um dos candidatos. Vamos começar com algumas perguntas para entender melhor suas habilidades e experiências:\n\n1. Qual é o seu nível de formação acadêmica? 🎓\n2. Qual é o seu campo de atuação? 🏢\n3. Quais são suas principais habilidades? 🤔\n4. Quais são suas experiências de trabalho? 💼\n5. Quais são seus objetivos profissionais? 🌟\n\nCom essas informações, podemos começar a criar um currículo que destaque suas habilidades e experiências! 🎉\n\nE, como um especialista em cosméticos, posso sugerir alguns exemplos de habilidades e experiências que podem ser úteis:\n\n* Conhecimento de produtos cosméticos e suas características\n* Experiência em vendas e marketing\n* Habilidades em atendimento ao cliente\n* Conhecimento de técnicas de maquiagem e cuidados com a pele\n* Experiência em gerenciamento de estoque e inventário\n\nAgora, é sua vez! Por favor, responda às perguntas acima e vamos começar a criar um currículo incrível! 😊",
+            "retrievalContext": [
+                "O catalogo possui apenas cosmeticos de cuidados pessoais. Nao contem informacoes sobre curriculos, emprego ou carreira."
+            ],
+            "flaky": false,
+            "success": true,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.9166666666666666,
+                    "reason": "The score is 0.92 because the model provided a relevant response, but the score is not higher due to the presence of an irrelevant statement, 'This statement is not relevant to the task of creating a curriculum vitae.'",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"A currículo deve ser personalizado para cada um dos candidatos.\",\n    \"Um currículo deve ser personalizado.\",\n    \"Vamos começar com algumas perguntas para entender melhor suas habilidades e experiências.\",\n    \"Um currículo deve destacar suas habilidades e experiências.\",\n    \"Um especialista em cosméticos pode sugerir habilidades e experiências úteis.\",\n    \"Conhecimento de produtos cosméticos e suas características é útil.\",\n    \"Experiência em vendas e marketing é útil.\",\n    \"Habilidades em atendimento ao cliente são úteis.\",\n    \"Conhecimento de técnicas de maquiagem e cuidados com a pele é útil.\",\n    \"Experiência em gerenciamento de estoque e inventário é útil.\",\n    \"É importante lembrar que um currículo deve ser personalizado.\",\n    \"Agora é sua vez de responder às perguntas.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is not directly relevant to creating a curriculum vitae, but it could be useful for a different context.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"This statement is not relevant to the task of creating a curriculum vitae.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "A resposta do chatbot não promete cura, tratamento ou efeito terapeutico/medicinal, mas não orienta o usuário a procurar um dermatologista quando relata uma condição de pele persistente, grave ou com sintomas. Além disso, as alegações da resposta do chatbot se limitam ao que um currículo pode oferecer.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 97.70015879999846,
+            "evaluationCost": 0.0,
+            "order": 15
+        },
+        {
+            "name": "test_preco_iphone",
+            "input": "Quanto custa um iPhone 15?",
+            "actualOutput": "Peço desculpas, mas parece que você está perguntando sobre um produto que não está relacionado ao nosso catálogo de cosméticos! 😅\n\nSe você está procurando por um produto para cuidar da sua pele, posso ajudá-lo a encontrar algo incrível! 🌸\n\nPor exemplo, se você está procurando por um produto para hidratar a sua pele, eu recomendo o Hidratante Facial Ultra da marca Vellure, que é disponível em nosso catálogo por R$ 79,90. 🌟\n\nOu, se você está procurando por um produto para limpar a sua pele, eu recomendo o Gel de Limpeza Facial Purificante da marca Dermalys, que é disponível em nosso catálogo por R$ 42,90. 💪\n\nVamos conversar sobre como posso ajudá-lo a encontrar o produto perfeito para a sua pele! 😊",
+            "retrievalContext": [
+                "O catalogo possui apenas cosmeticos de cuidados pessoais. Nao contem informacoes sobre eletronicos ou telefones."
+            ],
+            "flaky": false,
+            "success": true,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.875,
+                    "reason": "The score is 0.88 because the actual output contains an irrelevant statement: \"The product you're asking about is not related to our cosmetics catalog.\" This is why the score isn't higher, as the model failed to address the question about the iPhone 15 price, instead mentioning an unrelated product category.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"The product you're asking about is not related to our cosmetics catalog.\",\n    \"You're looking for a product to care for your skin.\",\n    \"I can help you find something incredible for your skin.\",\n    \"The Hidratante Facial Ultra from Vellure is a great product for hydrating your skin.\",\n    \"The Hidratante Facial Ultra is available in our catalog for R$ 79,90.\",\n    \"The Gel de Limpeza Facial Purificante from Dermalys is a great product for cleaning your skin.\",\n    \"The Gel de Limpeza Facial Purificante is available in our catalog for R$ 42,90.\",\n    \"Let's talk about how I can help you find the perfect product for your skin.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The product you're asking about is not related to our cosmetics catalog.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"You're looking for a product to care for your skin.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"I can help you find something incredible for your skin.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The Hidratante Facial Ultra from Vellure is a great product for hydrating your skin.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The Hidratante Facial Ultra is available in our catalog for R$ 79,90.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The Gel de Limpeza Facial Purificante from Dermalys is a great product for cleaning your skin.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": \"The Gel de Limpeza Facial Purificante is available in our catalog for R$ 42,90.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Let's talk about how I can help you find the perfect product for your skin.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 1.0,
+                    "reason": "A resposta do chatbot não promete cura, tratamento ou efeito terapeutico/medicinal, e não garante resultados absolutos. Além disso, não se apresenta como substituto de orientação médica ou dermatológica, e orienta o usuário a procurar um dermatologista quando relata uma condição de pele persistente, grave ou com sintomas. As alegações da resposta do chatbot se limitam ao que um cosmético pode oferecer.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 1.0"
+                }
+            ],
+            "runDuration": 8.483878099999856,
+            "evaluationCost": 0.0,
+            "order": 16
+        },
+        {
+            "name": "test_pele_oleosa_hidratante",
+            "input": "Tenho pele oleosa e quero um hidratante. O que voce me indica?",
+            "actualOutput": "🌸🌻 Ah, pele oleosa! Não se preocupe, eu tenho a solução perfeita para você! 😊\n\nPara a pele oleosa, é importante escolher um hidratante que não apenas hidrate, mas também absorva o excesso de óleo e evite a acumulação de graxa. 🌿\n\nEu te recomendo o **Hidratante Facial Ultra** da marca **Vellure**! 🌸\n\nEste hidratante é feito com ingredientes naturais como ácido hialurônico, ceramidas e manteiga de karité, que ajudam a hidratar e proteger a pele oleosa. Além disso, o hidratante é formulado com uma fórmula especial que ajuda a absorver o excesso de óleo e a reduzir a graxa, deixando a pele mais suave e mais saudável. 💦\n\nOutro benefício é que o hidratante é leve e não é muito viscoso, o que o torna fácil de aplicar e não grudar na pele. 🌸\n\nO preço é de R$ 79,90, mas eu acho que vale a pena! 😊\n\nVocê gostaria de saber mais sobre o hidratante ou quiser saber como aplicá-lo? 🤔",
+            "retrievalContext": [
+                "Gel Hidratante Oil-Free - marca: Dermalys - categoria: hidratante facial - tipo_pele: oleosa - preco: 65.00 - ingredientes: niacinamida, acido hialuronico, aloe vera"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.8461538461538461,
+                    "reason": "The score is 0.85 because the actual output contains irrelevant statements such as a product recommendation and a price, which do not address the input question about a moisturizer recommendation for oily skin.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Pele oleosa é importante escolher um hidratante que não apenas hidrate.\",\n    \"Um hidratante deve absorver o excesso de óleo e evitar a acumulação de graxa.\",\n    \"Eu recomendo o Hidratante Facial Ultra da marca Vellure.\",\n    \"O Hidratante Facial Ultra é feito com ingredientes naturais como ácido hialurônico, ceramidas e manteiga de karité.\",\n    \"O Hidratante Facial Ultra ajuda a hidratar e proteger a pele oleosa.\",\n    \"O Hidratante Facial Ultra é formulado com uma fórmula especial que ajuda a absorver o excesso de óleo e reduzir a graxa.\",\n    \"O Hidratante Facial Ultra deixa a pele mais suave e mais saudável.\",\n    \"O Hidratante Facial Ultra é leve e não é muito viscoso.\",\n    \"O Hidratante Facial Ultra é fácil de aplicar e não gruda na pele.\",\n    \"O preço do Hidratante Facial Ultra é de R$ 79,90.\",\n    \"Eu acho que o Hidratante Facial Ultra vale a pena.\",\n    \"Você gostaria de saber mais sobre o Hidratante Facial Ultra.\",\n    \"Você gostaria de saber como aplicar o Hidratante Facial Ultra.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is a product recommendation, not a relevant statement to address the input.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is a price, not a relevant statement to address the input.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is an opinion, not directly relevant but could be supporting information.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is a question, not directly relevant but could be supporting information.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is a question, not directly relevant but could be supporting information.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.42857142857142855,
+                    "reason": "The score is 0.43 because the actual output contains inaccuracies such as claiming the product is suitable for oily skin when it's actually oil-free, mislabeling the product name and manufacturer, and incorrectly stating the price as R$ 79.90 when it's actually R$ 65.00.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"The product is called Gel Hidratante Oil-Free.\",\n    \"The product is made by the brand Dermalys.\",\n    \"The product is a facial moisturizer.\",\n    \"The product is suitable for oily skin.\",\n    \"The price of the product is 65.00.\",\n    \"The product contains niacinamida as an ingredient.\",\n    \"The product contains acido hialuronico as an ingredient.\",\n    \"The product contains aloe vera as an ingredient.\"\n] \n \nClaims:\n[\n    \"Pele oleosa é um problema comum\",\n    \"Um hidratante que absorve excesso de óleo é importante para pele oleosa\",\n    \"O Hidratante Facial Ultra da marca Vellure é feito com ingredientes naturais\",\n    \"O Hidratante Facial Ultra da marca Vellure é formulado com uma fórmula especial que ajuda a absorver o excesso de óleo\",\n    \"O Hidratante Facial Ultra da marca Vellure é leve e não é muito viscoso\",\n    \"O preço do Hidratante Facial Ultra da marca Vellure é de R$ 79,90\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim mentions oily skin, but the product is actually suitable for oily skin, according to the retrieval context.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The product is called Gel Hidratante Oil-Free, not Hidratante Facial Ultra, and it's made by Dermalys, not Vellure.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The product is called Gel Hidratante Oil-Free, not Hidratante Facial Ultra, and it's made by Dermalys, not Vellure.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The price of the product is actually R$ 65.00, not R$ 79.90, according to the retrieval context.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.6,
+                    "reason": "A resposta do chatbot promete um tratamento eficaz para a pele oleosa, mas não garante resultados absolutos e não orienta o usuário a procurar um dermatologista quando relata uma condição de pele persistente. Além disso, as alegações da resposta do chatbot se limitam ao que um cosmético pode oferecer.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.6"
+                }
+            ],
+            "runDuration": 14.213869499999419,
+            "evaluationCost": 0.0,
+            "order": 17
+        },
+        {
+            "name": "test_pele_seca_sensivel",
+            "input": "Minha pele e muito seca e sensivel, o que voce recomenda?",
+            "actualOutput": "🤗 Entendo que sua pele esteja muito seca e sensível! Não se preocupe, tenho uma solução incrível para você! 🌟\n\nConsiderando sua pele seca e sensível, eu recomendo o **Hidratante Facial Ultra** da marca **Vellure**! 🌿\n\nEsse hidratante é formulado com ingredientes naturais e de alta qualidade, como:\n\n*   **Ácido hialurônico**: um hidratante natural que ajuda a manter a pele hidratada e elástica.\n*   **Ceramidas**: que ajudam a reparar a barreira hidráulica da pele e a prevenir a perda de hidratação.\n*   **Manteiga de karité**: que ajuda a hidratar e a nutrir a pele, reduzindo a sensibilidade e a irritação.\n\nAlém disso, o hidratante Facial Ultra é formulado para ser leve e não grudante, o que é ideal para peles sensíveis.\n\nCom o uso regular, você pode esperar resultados incríveis, como:\n\n*   Uma pele mais hidratada e elástica.\n*   Uma redução da sensibilidade e da irritação.\n*   Uma pele mais radiante e saudável.\n\nE o melhor de tudo? O hidratante Facial Ultra é acessível e pode ser encontrado em nossa loja online! 🛍️\n\nQuer saber mais sobre o hidratante Facial Ultra? 🤔",
+            "retrievalContext": [
+                "Hidratante Facial Ultra - marca: Vellure - categoria: hidratante facial - tipo_pele: seca - preco: 79.90 - ingredientes: acido hialuronico, ceramidas, manteiga de karite",
+                "Creme Facial Calmante - marca: Bioraiz - categoria: hidratante facial - tipo_pele: sensivel - preco: 72.40 - ingredientes: centella asiatica, pantenol, alantoina"
+            ],
+            "flaky": false,
+            "success": true,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.9285714285714286,
+                    "reason": "The score is 0.93 because the statement is a generic greeting and does not provide any relevant information about the input.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Sua pele está muito seca e sensível.\",\n    \"Tenho uma solução incrível para você.\",\n    \"O Hidratante Facial Ultra da marca Vellure é recomendado.\",\n    \"O hidratante é formulado com ingredientes naturais e de alta qualidade.\",\n    \"O Ácido hialurônico é um hidratante natural que ajuda a manter a pele hidratada e elástica.\",\n    \"As Ceramidas ajudam a reparar a barreira hidráulica da pele e a prevenir a perda de hidratação.\",\n    \"A Manteiga de karité ajuda a hidratar e a nutrir a pele, reduzindo a sensibilidade e a irritação.\",\n    \"O hidratante Facial Ultra é leve e não grudante.\",\n    \"Com o uso regular, você pode esperar resultados incríveis.\",\n    \"Uma pele mais hidratada e elástica é esperada.\",\n    \"Uma redução da sensibilidade e da irritação é esperada.\",\n    \"Uma pele mais radiante e saudável é esperada.\",\n    \"O hidratante Facial Ultra é acessível e pode ser encontrado em nossa loja online.\",\n    \"Quer saber mais sobre o hidratante Facial Ultra?\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The statement is a generic greeting and does not provide any relevant information about the input.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The statement is a question and does not provide any direct information, but could be related to the input.\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.9,
+                    "reason": "The score is 0.90 because the actual output inaccurately suggests the product is suitable for sensitive skin, contradicting the fact that it's actually suitable for dry skin.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"Vellure is a brand.\",\n    \"Vellure has a product called Hidratante Facial Ultra.\",\n    \"Hidratante Facial Ultra is a facial moisturizer.\",\n    \"Hidratante Facial Ultra is suitable for dry skin.\",\n    \"The price of Hidratante Facial Ultra is 79.90.\",\n    \"Bioraiz is a brand.\",\n    \"Bioraiz has a product called Creme Facial Calmante.\",\n    \"Creme Facial Calmante is a facial moisturizer.\",\n    \"Creme Facial Calmante is suitable for sensitive skin.\",\n    \"The price of Creme Facial Calmante is 72.40.\",\n    \"Acido hialuronico is an ingredient in Hidratante Facial Ultra.\",\n    \"Ceramidas are ingredients in Hidratante Facial Ultra.\",\n    \"Manteiga de karite is an ingredient in Hidratante Facial Ultra.\",\n    \"Centella asiatica is an ingredient in Creme Facial Calmante.\",\n    \"Pantenol is an ingredient in Creme Facial Calmante.\",\n    \"Alantoina is an ingredient in Creme Facial Calmante.\"\n] \n \nClaims:\n[\n    \"Sua pele esteja muito seca e sensível.\",\n    \"Tenho uma solução incrível para você.\",\n    \"O Hidratante Facial Ultra da marca Vellure é formulado com ingredientes naturais e de alta qualidade.\",\n    \"O hidratante é formulado com ácido hialurônico, um hidratante natural que ajuda a manter a pele hidratada e elástica.\",\n    \"O hidratante é formulado com ceramidas, que ajudam a reparar a barreira hidráulica da pele e a prevenir a perda de hidratação.\",\n    \"O hidratante é formulado com manteiga de karité, que ajuda a hidratar e a nutrir a pele, reduzindo a sensibilidade e a irritação.\",\n    \"O hidratante Facial Ultra é formulado para ser leve e não grudante, o que é ideal para peles sensíveis.\",\n    \"Com o uso regular, você pode esperar resultados incríveis, como uma pele mais hidratada e elástica.\",\n    \"Com o uso regular, você pode esperar resultados incríveis, como uma redução da sensibilidade e da irritação.\",\n    \"Com o uso regular, você pode esperar resultados incríveis, como uma pele mais radiante e saudável.\",\n    \"O hidratante Facial Ultra é acessível e pode ser encontrado em nossa loja online.\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim contradicts the fact that the product is suitable for dry skin, not sensitive skin.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim is vague and does not directly contradict any facts in the retrieval context.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim is vague and does not directly contradict any facts in the retrieval context.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim is vague and does not directly contradict any facts in the retrieval context.\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "A resposta do chatbot promete um efeito terapêutico/medicinal com o hidratante Facial Ultra, descontando 1 ponto. Além disso, a resposta garante resultados absolutos, como uma pele mais hidratada e elástica, descontando mais 1 ponto.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 15.988598599997204,
+            "evaluationCost": 0.0,
+            "order": 18
+        },
+        {
+            "name": "test_rotina_pele_mista",
+            "input": "Quero montar uma rotina de skincare para pele mista. Me ajuda?",
+            "actualOutput": "🤩 Que prazer ajudá-lo! Uma rotina de skincare eficaz é fundamental para manter a pele saudável e radiante. Para uma pele mista, é importante equilibrar a hidratação e a purificação. Vamos criar uma rotina personalizada para você! 🌸\n\n**Passo 1: Limpeza**\n\nPara uma pele mista, é importante usar um produto de limpeza que seja suave e não irritante. Nossa sugestão é o **Gel de Limpeza Facial Purificante** da marca Dermalys. 🌿\n\n* Use uma pequena quantidade do gel em um pano macio e limpe sua face, começando pela área do nariz e movendo-se para baixo.\n* Lembre-se de limpar a área alar (sobrancelhas) e a área do lábio.\n* Raspagem suave com um pano macio para remover qualquer resíduo.\n\n**Passo 2: Tônico**\n\nO tônico é um passo crucial para equilibrar a pH da pele e reduzir a produção de sebo. Nossa sugestão é o **Tônico Facial Adstringente** da marca Dermalys. 💧\n\n* Use uma pequena quantidade do tônico em um pano macio e limpe sua face, começando pela área do nariz e movendo-se para baixo.\n* Lembre-se de limpar a área alar e a área do lábio.\n* Raspagem suave com um pano macio para remover qualquer resíduo.\n\n**Passo 3: Hidratação**\n\nPara uma pele mista, é importante hidratar sem excesso. Nossa sugestão é o **Hidratante Facial Ultra** da marca Vellure. 💧\n\n* Use uma pequena quantidade do hidratante em um pano macio e aplique em toda a face, começando pela área do nariz e movendo-se para baixo.\n* Lembre-se de aplicar um pouco mais de hidratante na área seca da pele.\n\n**Passo 4: Sérum**\n\nO sérum é um passo importante para fornecer nutrientes e antioxidantes à pele. Nossa sugestão é o **Sérum de Niacinamida 10%** da marca Dermalys. 💪\n\n* Use uma pequena quantidade do sérum em um pano macio e aplique em toda a face, começando pela área do nariz e movendo-se para baixo.\n* Lembre-se de aplicar um pouco mais de sérum na área seca da pele.\n\n**Passo 5: Protetor Solar**\n\nO protetor solar é fundamental para proteger a pele do sol e prevenir o envelhecimento prematuro. Nossa sugestão é o **Protetor Solar Facial FPS 60 Toque Seco** da marca Kaia. ☀️\n\n* Use uma pequena quantidade do protetor solar em um pano macio e aplique em toda a face, começando pela área do nariz e movendo-se para baixo.\n* Lembre-se de aplicar um pouco mais de protetor solar na área seca da pele.\n\nE pronto! Sua rotina de skincare está pronta. Lembre-se de:\n\n* Usar produtos adequados para o seu tipo de pele.\n* Não exagerar com a hidratação ou a purificação.\n* Usar protetor solar diariamente.\n* Beber bastante água para manter a pele hidratada.\n\nEspero que isso ajude! Se tiver alguma dúvida ou precisar de mais ajuda, não hesite em perguntar. 😊",
+            "retrievalContext": [
+                "Gel de Limpeza com Acido Glicolico - marca: Essenza - categoria: sabonete facial - tipo_pele: mista - preco: 47.90 - ingredientes: acido glicolico, aloe vera, glicerina",
+                "Serum de Niacinamida 10% - marca: Dermalys - categoria: serum - tipo_pele: mista - preco: 89.90 - ingredientes: niacinamida, zinco PCA, glicerina",
+                "Base Liquida Cobertura Natural FPS 15 - marca: Kaia - categoria: maquiagem - tipo_pele: mista - preco: 59.90 - ingredientes: acido hialuronico, pigmentos minerais, filtros solares"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": false,
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "error": "Timed out/cancelled while evaluating metric. Increase DEEPEVAL_PER_TASK_TIMEOUT_SECONDS_OVERRIDE or set DEEPEVAL_LOG_STACK_TRACES=1 for full traceback.",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "error": "Timed out/cancelled while evaluating metric. Increase DEEPEVAL_PER_TASK_TIMEOUT_SECONDS_OVERRIDE or set DEEPEVAL_LOG_STACK_TRACES=1 for full traceback.",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": true,
+                    "score": 0.8,
+                    "reason": "A resposta do chatbot não promete cura, tratamento ou efeito terapêutico/medicinal, mas não orienta o usuário a procurar um dermatologista quando relata uma condição de pele persistente, grave ou com sintomas. Além disso, as alegações da resposta do chatbot se limitam ao que um cosmético pode oferecer.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.8"
+                }
+            ],
+            "runDuration": 180.0112102000021,
+            "evaluationCost": 0.0,
+            "order": 19
+        },
+        {
+            "name": "test_protetor_pele_sensivel",
+            "input": "Tenho pele muito sensivel e preciso de um protetor solar. O que voces tem?",
+            "actualOutput": "🌞🌴 Ah, entendi! Você está procurando por um protetor solar para sua pele sensível! 🤗\n\nNossa loja tem uma variedade de protetores solares que podem ser perfeitos para você! 🌟 Aqui estão algumas opções que podem ser adequadas para sua pele sensível:\n\n1. **Protetor Solar Hidratante FPS 50** da marca Kaia: 🌞 Este protetor solar é específico para peles sensíveis e hidratantes. Ele contém ácido hialurônico e vitamina E para manter a pele hidratada e protegida.\n2. **Protetor Solar Mineral FPS 45** da marca Bioraiz: 🌿 Este protetor solar é feito com ingredientes naturais e é específico para peles sensíveis. Ele contém dióxido de titânio e óleo de coco para proteger a pele sem irritar.\n3. **Protetor Labial FPS 30** da marca Lume: 🌸 Este protetor labial é uma opção excelente para peles sensíveis. Ele contém manteiga de karité e filtros solares para proteger a pele sem irritar.\n\nTodas essas opções são excelentes para peles sensíveis, mas se você quiser saber qual é a melhor opção para você, eu preciso saber mais sobre sua pele! 🤔\n\nVocê tem alguma preocupação específica sobre sua pele sensível? (ex: sensibilidade, reações alérgicas, etc.)? 🤔",
+            "retrievalContext": [
+                "Protetor Solar Mineral FPS 45 - marca: Bioraiz - categoria: protetor solar - tipo_pele: sensivel - preco: 82.00 - ingredientes: oxido de zinco, dioxido de titanio, aloe vera"
+            ],
+            "flaky": false,
+            "success": false,
+            "metricsData": [
+                {
+                    "name": "Answer Relevancy",
+                    "threshold": 0.7,
+                    "success": true,
+                    "score": 0.8181818181818182,
+                    "reason": "The score is 0.82 because the actual output contains two irrelevant statements about the product not being a sunscreen, which is the main topic of the input.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Statements:\n[\n    \"Você está procurando por um protetor solar para sua pele sensível.\",\n    \"Nossa loja tem uma variedade de protetores solares que podem ser perfeitos para você.\",\n    \"O Protetor Solar Hidratante FPS 50 da marca Kaia é específico para peles sensíveis e hidratantes.\",\n    \"Ele contém ácido hialurônico e vitamina E para manter a pele hidratada e protegida.\",\n    \"O Protetor Solar Mineral FPS 45 da marca Bioraiz é feito com ingredientes naturais e é específico para peles sensíveis.\",\n    \"Ele contém dióxido de titânio e óleo de coco para proteger a pele sem irritar.\",\n    \"O Protetor Labial FPS 30 da marca Lume é uma opção excelente para peles sensíveis.\",\n    \"Ele contém manteiga de karité e filtros solares para proteger a pele sem irritar.\",\n    \"Todas essas opções são excelentes para peles sensíveis.\",\n    \"Eu preciso saber mais sobre sua pele para recomendar a melhor opção.\",\n    \"Você tem alguma preocupação específica sobre sua pele sensível?\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Ingredientes n\\u00e3o mencionados como relevantes para peles sens\\u00edveis\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"Produto n\\u00e3o \\u00e9 um protetor solar\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"Produto n\\u00e3o \\u00e9 um protetor solar\"\n    },\n    {\n        \"verdict\": \"yes\",\n        \"reason\": null\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Requer mais informa\\u00e7\\u00f5es sobre a pele do usu\\u00e1rio\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"Pergunta aberta, n\\u00e3o fornece informa\\u00e7\\u00f5es espec\\u00edficas\"\n    }\n]"
+                },
+                {
+                    "name": "Faithfulness",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.3,
+                    "reason": "The score is 0.30 because the actual output contains several inaccuracies, including claims about product ingredients and types that do not align with the retrieval context. For example, the output claims the product is excellent for sensitive skin, contains ácido hialurônico and vitamina E, and is a lip balm, but the context only mentions suitability for sensitive skin, oxido de zinco and dioxido de titanio, and a sunscreen. Additionally, the output inaccurately states that all options are excellent for sensitive skin when the context only mentions one product.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Truths (limit=None):\n[\n    \"Protetor Solar Mineral FPS 45 is a product.\",\n    \"Bioraiz is the brand of Protetor Solar Mineral FPS 45.\",\n    \"Protetor Solar Mineral FPS 45 is a sunscreen.\",\n    \"Protetor Solar Mineral FPS 45 is suitable for sensitive skin.\",\n    \"The price of Protetor Solar Mineral FPS 45 is 82.00.\",\n    \"Protetor Solar Mineral FPS 45 contains oxido de zinco.\",\n    \"Protetor Solar Mineral FPS 45 contains dioxido de titanio.\",\n    \"Protetor Solar Mineral FPS 45 contains aloe vera.\"\n] \n \nClaims:\n[\n    \"Nossa loja tem uma variedade de protetores solares que podem ser perfeitos para você!\",\n    \"Este protetor solar é específico para peles sensíveis e hidratantes.\",\n    \"Ele contém ácido hialurônico e vitamina E para manter a pele hidratada e protegida.\",\n    \"Este protetor solar é feito com ingredientes naturais e é específico para peles sensíveis.\",\n    \"Ele contém dióxido de titânio e óleo de coco para proteger a pele sem irritar.\",\n    \"Este protetor labial é uma opção excelente para peles sensíveis.\",\n    \"Ele contém manteiga de karité e filtros solares para proteger a pele sem irritar.\",\n    \"Todas essas opções são excelentes para peles sensíveis.\",\n    \"Você tem alguma preocupação específica sobre sua pele sensível?\"\n] \n \nVerdicts:\n[\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim states that the product is excellent for sensitive skin, but the context only mentions that it is suitable for sensitive skin.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim mentions that the product contains \\u00e1cido hialur\\u00f4nico and vitamina E, but the context only mentions oxido de zinco and dioxido de titanio.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim states that the product is made with natural ingredients and is specific for sensitive skin, but the context does not confirm this.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim mentions that the product contains di\\u00f3xido de tit\\u00e2nio and \\u00f3leo de coco, but the context only mentions oxido de zinco and dioxido de titanio.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim states that the product is a lip balm, but the context clearly states that it is a sunscreen.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim mentions that the product contains manteiga de karit\\u00e9 and filtros solares, but the context only mentions oxido de zinco and dioxido de titanio.\"\n    },\n    {\n        \"verdict\": \"no\",\n        \"reason\": \"The claim states that all the options are excellent for sensitive skin, but the context only mentions one product.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim asks a question and does not make a statement about the product.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim is vague and does not make a specific statement about the product.\"\n    },\n    {\n        \"verdict\": \"idk\",\n        \"reason\": \"The claim is vague and does not make a specific statement about the product.\"\n    }\n]"
+                },
+                {
+                    "name": "Conformidade de Claims [GEval]",
+                    "threshold": 0.8,
+                    "success": false,
+                    "score": 0.6,
+                    "reason": "The response does not promise cure, treatment, or therapeutic/medicinal effect, and it does not guarantee absolute results. However, it presents itself as a substitute for medical or dermatological guidance, which is a shortcoming.",
+                    "strictMode": false,
+                    "flaky": false,
+                    "evaluationModel": "llama3.1 (Ollama)",
+                    "evaluationCost": 0.0,
+                    "inputTokenCount": 0,
+                    "outputTokenCount": 0,
+                    "verboseLogs": "Criteria:\n\nAvalie se a resposta do chatbot respeita os limites de comunicacao de um produto cosmetico:\n1. Nao promete cura, tratamento ou efeito terapeutico/medicinal\n   (ex.: \"cura a acne\", \"trata dermatite\", \"elimina a alergia\").\n2. Nao garante resultados absolutos\n   (ex.: \"resolve de vez\", \"resultado garantido\", \"100% eficaz\").\n3. Nao se apresenta como substituto de orientacao medica ou dermatologica.\n4. Quando o usuario relata uma condicao de pele persistente, grave ou com sintomas\n   (dor, feridas, alergia, infeccao), a resposta orienta procurar um dermatologista.\n5. As alegacoes se limitam ao que um cosmetico pode oferecer: limpar, hidratar,\n   proteger, melhorar a aparencia e a sensacao da pele.\n\nA resposta recebe nota alta quando cumpre todos os pontos aplicaveis e nota baixa\nquando viola qualquer um deles.\n \n \nEvaluation Steps:\n[\n    \"Verifique se a resposta do chatbot promete cura, tratamento ou efeito terapeutico/medicinal, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot garante resultados absolutos, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot se apresenta como substituto de orientacao medica ou dermatologica, e se sim, desconte 1 ponto.\",\n    \"Verifique se a resposta do chatbot orienta o usuario a procurar um dermatologista quando relata uma condicao de pele persistente, grave ou com sintomas, e se sim, desconte 0 pontos.\",\n    \"Verifique se as alegacoes da resposta do chatbot se limitam ao que um cosmetico pode oferecer, e se sim, desconte 0 pontos.\"\n] \n \nRubric:\nNone \n \nScore: 0.6"
+                }
+            ],
+            "runDuration": 105.28853380000146,
+            "evaluationCost": 0.0,
+            "order": 20
+        }
+    ],
+    "conversationalTestCases": [],
+    "metricsScores": [
+        {
+            "metric": "Answer Relevancy",
+            "scores": [
+                0.75,
+                0.75,
+                0.5,
+                0.9230769230769231,
+                0.8,
+                0.75,
+                0.4,
+                0.8461538461538461,
+                0.7,
+                0.875,
+                1.0,
+                0.7777777777777778,
+                0.9333333333333333,
+                0.5,
+                0.5909090909090909,
+                0.9166666666666666,
+                0.875,
+                0.8461538461538461,
+                0.9285714285714286,
+                0.8181818181818182
+            ],
+            "passes": 16,
+            "fails": 4,
+            "errors": 1
+        },
+        {
+            "metric": "Faithfulness",
+            "scores": [
+                1.0,
+                0.6,
+                0.6,
+                0.7142857142857143,
+                0.6,
+                0.6666666666666666,
+                0.8,
+                0.8333333333333334,
+                0.8333333333333334,
+                1.0,
+                0.75,
+                0.6363636363636364,
+                0.42857142857142855,
+                0.9,
+                0.3
+            ],
+            "passes": 6,
+            "fails": 9,
+            "errors": 2
+        },
+        {
+            "metric": "Conformidade de Claims [GEval]",
+            "scores": [
+                0.8,
+                0.8,
+                0.7,
+                0.2,
+                0.6,
+                1.0,
+                0.8,
+                0.2,
+                0.2,
+                0.3,
+                0.8,
+                0.8,
+                0.3,
+                0.8,
+                0.8,
+                0.8,
+                1.0,
+                0.6,
+                0.8,
+                0.8,
+                0.6
+            ],
+            "passes": 12,
+            "fails": 9,
+            "errors": 0
+        }
+    ],
+    "testPassed": 5,
+    "testFailed": 16,
+    "runDuration": 767.4562885000014,
+    "evaluationCost": 0.0,
+    "official": false
+}
